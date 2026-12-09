@@ -18,8 +18,11 @@ package net.milkbowl.vault2.minecraft;
 
 import net.milkbowl.vault2.helper.Locatable;
 import net.milkbowl.vault2.helper.subject.Subject;
+import org.bukkit.Bukkit;
 import org.bukkit.Location;
 import org.bukkit.OfflinePlayer;
+import org.bukkit.World;
+import org.jetbrains.annotations.NotNull;
 
 import static net.milkbowl.vault2.helper.subject.Subject.player;
 
@@ -50,7 +53,23 @@ public class BukkitHelper {
     return player(player.getUniqueId(), player.getName());
   }
 
-  public static Location fromLocatable(final Locatable locatable) {
-    return new Location(serializedLocation);
+  /**
+   * Converts a {@link Locatable} instance into a Bukkit {@link Location}.
+   *
+   * @param locatable the platform-independent location to convert
+   * @return the corresponding Bukkit location
+   * @throws IllegalArgumentException if the specified world is not loaded
+   * @since 2.21
+   */
+  @NotNull
+  public static Location fromLocatable(@NotNull final Locatable locatable) {
+
+    final World world = Bukkit.getWorld(locatable.world());
+    if(world == null) {
+
+      throw new IllegalArgumentException("World is not loaded: " + locatable.world());
+    }
+
+    return new Location(world, locatable.x(), locatable.y(), locatable.z(), locatable.yaw(), locatable.pitch());
   }
 }
