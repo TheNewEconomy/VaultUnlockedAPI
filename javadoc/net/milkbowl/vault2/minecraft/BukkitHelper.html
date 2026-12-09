@@ -17,7 +17,7 @@
     catch(err) {
     }
 //-->
-var methods = {"i0":9};
+var methods = {"i0":9,"i1":9};
 var tabs = {65535:["t0","All Methods"],1:["t1","Static Methods"],8:["t4","Concrete Methods"]};
 var altColor = "altColor";
 var rowColor = "rowColor";
@@ -158,6 +158,12 @@ extends <a href="https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html
 <th class="colLast" scope="col">Method and Description</th>
 </tr>
 <tr id="i0" class="altColor">
+<td class="colFirst"><code>static @NotNull org.bukkit.Location</code></td>
+<td class="colLast"><code><span class="memberNameLink"><a href="../../../../net/milkbowl/vault2/minecraft/BukkitHelper.html#fromLocatable-net.milkbowl.vault2.helper.Locatable-">fromLocatable</a></span>(@NotNull <a href="../../../../net/milkbowl/vault2/helper/Locatable.html" title="class in net.milkbowl.vault2.helper">Locatable</a>&nbsp;locatable)</code>
+<div class="block">Converts a <a href="../../../../net/milkbowl/vault2/helper/Locatable.html" title="class in net.milkbowl.vault2.helper"><code>Locatable</code></a> instance into a Bukkit <code>Location</code>.</div>
+</td>
+</tr>
+<tr id="i1" class="rowColor">
 <td class="colFirst"><code>static <a href="../../../../net/milkbowl/vault2/helper/subject/Subject.html" title="class in net.milkbowl.vault2.helper.subject">Subject</a></code></td>
 <td class="colLast"><code><span class="memberNameLink"><a href="../../../../net/milkbowl/vault2/minecraft/BukkitHelper.html#fromPlayer-org.bukkit.OfflinePlayer-">fromPlayer</a></span>(org.bukkit.OfflinePlayer&nbsp;player)</code>
 <div class="block">Creates a <code>Subject</code> instance representing a player using the provided <code>OfflinePlayer</code>.</div>
@@ -205,7 +211,7 @@ extends <a href="https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html
 <a name="fromPlayer-org.bukkit.OfflinePlayer-">
 <!--   -->
 </a>
-<ul class="blockListLast">
+<ul class="blockList">
 <li class="blockList">
 <h4>fromPlayer</h4>
 <pre>public static&nbsp;<a href="../../../../net/milkbowl/vault2/helper/subject/Subject.html" title="class in net.milkbowl.vault2.helper.subject">Subject</a>&nbsp;fromPlayer(org.bukkit.OfflinePlayer&nbsp;player)</pre>
@@ -218,6 +224,28 @@ extends <a href="https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html
 <dd><code>player</code> - the <code>OfflinePlayer</code> instance containing the player's details</dd>
 <dt><span class="returnLabel">Returns:</span></dt>
 <dd>a <code>Subject</code> instance representing the specified player</dd>
+</dl>
+</li>
+</ul>
+<a name="fromLocatable-net.milkbowl.vault2.helper.Locatable-">
+<!--   -->
+</a>
+<ul class="blockListLast">
+<li class="blockList">
+<h4>fromLocatable</h4>
+<pre>@NotNull
+public static&nbsp;@NotNull org.bukkit.Location&nbsp;fromLocatable(@NotNull
+                                                                  @NotNull <a href="../../../../net/milkbowl/vault2/helper/Locatable.html" title="class in net.milkbowl.vault2.helper">Locatable</a>&nbsp;locatable)</pre>
+<div class="block">Converts a <a href="../../../../net/milkbowl/vault2/helper/Locatable.html" title="class in net.milkbowl.vault2.helper"><code>Locatable</code></a> instance into a Bukkit <code>Location</code>.</div>
+<dl>
+<dt><span class="paramLabel">Parameters:</span></dt>
+<dd><code>locatable</code> - the platform-independent location to convert</dd>
+<dt><span class="returnLabel">Returns:</span></dt>
+<dd>the corresponding Bukkit location</dd>
+<dt><span class="throwsLabel">Throws:</span></dt>
+<dd><code><a href="https://docs.oracle.com/javase/8/docs/api/java/lang/IllegalArgumentException.html?is-external=true" title="class or interface in java.lang">IllegalArgumentException</a></code> - if the specified world is not loaded</dd>
+<dt><span class="simpleTagLabel">Since:</span></dt>
+<dd>2.21</dd>
 </dl>
 </li>
 </ul>

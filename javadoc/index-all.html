@@ -67,7 +67,7 @@
 <!--   -->
 </a></div>
 <!-- ========= END OF TOP NAVBAR ========= -->
-<div class="contentContainer"><a href="#I:A">A</a>&nbsp;<a href="#I:B">B</a>&nbsp;<a href="#I:C">C</a>&nbsp;<a href="#I:D">D</a>&nbsp;<a href="#I:E">E</a>&nbsp;<a href="#I:F">F</a>&nbsp;<a href="#I:G">G</a>&nbsp;<a href="#I:H">H</a>&nbsp;<a href="#I:I">I</a>&nbsp;<a href="#I:L">L</a>&nbsp;<a href="#I:M">M</a>&nbsp;<a href="#I:N">N</a>&nbsp;<a href="#I:P">P</a>&nbsp;<a href="#I:R">R</a>&nbsp;<a href="#I:S">S</a>&nbsp;<a href="#I:T">T</a>&nbsp;<a href="#I:U">U</a>&nbsp;<a href="#I:V">V</a>&nbsp;<a href="#I:W">W</a>&nbsp;<a name="I:A">
+<div class="contentContainer"><a href="#I:A">A</a>&nbsp;<a href="#I:B">B</a>&nbsp;<a href="#I:C">C</a>&nbsp;<a href="#I:D">D</a>&nbsp;<a href="#I:E">E</a>&nbsp;<a href="#I:F">F</a>&nbsp;<a href="#I:G">G</a>&nbsp;<a href="#I:H">H</a>&nbsp;<a href="#I:I">I</a>&nbsp;<a href="#I:L">L</a>&nbsp;<a href="#I:M">M</a>&nbsp;<a href="#I:N">N</a>&nbsp;<a href="#I:O">O</a>&nbsp;<a href="#I:P">P</a>&nbsp;<a href="#I:R">R</a>&nbsp;<a href="#I:S">S</a>&nbsp;<a href="#I:T">T</a>&nbsp;<a href="#I:U">U</a>&nbsp;<a href="#I:V">V</a>&nbsp;<a href="#I:W">W</a>&nbsp;<a href="#I:X">X</a>&nbsp;<a href="#I:Y">Y</a>&nbsp;<a href="#I:Z">Z</a>&nbsp;<a name="I:A">
 <!--   -->
 </a>
 <h2 class="title">A</h2>
@@ -161,6 +161,14 @@
 <dd>
 <div class="block">Retrieves a list of account IDs that are owned by the same owner as the specified account ID.</div>
 </dd>
+<dt><span class="memberNameLink"><a href="net/milkbowl/vault2/protection/context/ProtectionContext.html#action--">action()</a></span> - Method in class net.milkbowl.vault2.protection.context.<a href="net/milkbowl/vault2/protection/context/ProtectionContext.html" title="class in net.milkbowl.vault2.protection.context">ProtectionContext</a></dt>
+<dd>
+<div class="block">Retrieves the action.</div>
+</dd>
+<dt><span class="memberNameLink"><a href="net/milkbowl/vault2/protection/context/ProtectionContext.html#actor--">actor()</a></span> - Method in class net.milkbowl.vault2.protection.context.<a href="net/milkbowl/vault2/protection/context/ProtectionContext.html" title="class in net.milkbowl.vault2.protection.context">ProtectionContext</a></dt>
+<dd>
+<div class="block">Retrieves the actor.</div>
+</dd>
 <dt><span class="memberNameLink"><a href="net/milkbowl/vault2/economy/AsyncEconomy.html#addAccountMember-java.lang.String-java.util.UUID-java.util.UUID-">addAccountMember(String, UUID, UUID)</a></span> - Method in interface net.milkbowl.vault2.economy.<a href="net/milkbowl/vault2/economy/AsyncEconomy.html" title="interface in net.milkbowl.vault2.economy">AsyncEconomy</a></dt>
 <dd>
 <div class="block">Asynchronously adds a member to an account.</div>
@@ -196,6 +204,18 @@
 <dt><span class="memberNameLink"><a href="net/milkbowl/vault2/permission/PermissionUnlocked.html#addGroupAsync-net.milkbowl.vault2.helper.context.Context-net.milkbowl.vault2.helper.subject.Subject-java.lang.String-">addGroupAsync(Context, Subject, String)</a></span> - Method in interface net.milkbowl.vault2.permission.<a href="net/milkbowl/vault2/permission/PermissionUnlocked.html" title="interface in net.milkbowl.vault2.permission">PermissionUnlocked</a></dt>
 <dd>
 <div class="block">Adds a group to the specified subject within the provided context.</div>
+</dd>
+<dt><span class="memberNameLink"><a href="net/milkbowl/vault2/protection/management/ClaimManagement.html#addMember-net.milkbowl.vault2.helper.subject.Subject-java.lang.String-net.milkbowl.vault2.protection.claim.ClaimMember-">addMember(Subject, String, ClaimMember)</a></span> - Method in interface net.milkbowl.vault2.protection.management.<a href="net/milkbowl/vault2/protection/management/ClaimManagement.html" title="interface in net.milkbowl.vault2.protection.management">ClaimManagement</a></dt>
+<dd>
+<div class="block">Adds a member.</div>
+</dd>
+<dt><span class="memberNameLink"><a href="net/milkbowl/vault2/protection/context/ProtectionContext.html#affectedLocations--">affectedLocations()</a></span> - Method in class net.milkbowl.vault2.protection.context.<a href="net/milkbowl/vault2/protection/context/ProtectionContext.html" title="class in net.milkbowl.vault2.protection.context">ProtectionContext</a></dt>
+<dd>
+<div class="block">Retrieves additional targets as defensive copies.</div>
+</dd>
+<dt><span class="memberNameLink"><a href="net/milkbowl/vault2/protection/ProtectionResponse.html#allowed--">allowed()</a></span> - Method in class net.milkbowl.vault2.protection.<a href="net/milkbowl/vault2/protection/ProtectionResponse.html" title="class in net.milkbowl.vault2.protection">ProtectionResponse</a></dt>
+<dd>
+<div class="block">Checks explicit permission.</div>
 </dd>
 <dt><span class="memberNameLink"><a href="net/milkbowl/vault/economy/EconomyResponse.html#amount">amount</a></span> - Variable in class net.milkbowl.vault.economy.<a href="net/milkbowl/vault/economy/EconomyResponse.html" title="class in net.milkbowl.vault.economy">EconomyResponse</a></dt>
 <dd>
@@ -302,8 +322,28 @@
 <div class="block"><span class="deprecatedLabel">Deprecated.</span></div>
 <div class="block">Withdraw an amount from a bank account - DO NOT USE NEGATIVE AMOUNTS</div>
 </dd>
+<dt><span class="memberNameLink"><a href="net/milkbowl/vault2/protection/context/ProtectionContextKeys.html#BLOCK_TYPE">BLOCK_TYPE</a></span> - Static variable in class net.milkbowl.vault2.protection.context.<a href="net/milkbowl/vault2/protection/context/ProtectionContextKeys.html" title="class in net.milkbowl.vault2.protection.context">ProtectionContextKeys</a></dt>
+<dd>
+<div class="block">Metadata key for block type.</div>
+</dd>
+<dt><span class="memberNameLink"><a href="net/milkbowl/vault2/helper/Locatable.html#blockX--">blockX()</a></span> - Method in class net.milkbowl.vault2.helper.<a href="net/milkbowl/vault2/helper/Locatable.html" title="class in net.milkbowl.vault2.helper">Locatable</a></dt>
+<dd>
+<div class="block">Retrieves the floor-aligned blockX coordinate.</div>
+</dd>
+<dt><span class="memberNameLink"><a href="net/milkbowl/vault2/helper/Locatable.html#blockY--">blockY()</a></span> - Method in class net.milkbowl.vault2.helper.<a href="net/milkbowl/vault2/helper/Locatable.html" title="class in net.milkbowl.vault2.helper">Locatable</a></dt>
+<dd>
+<div class="block">Retrieves the floor-aligned blockY coordinate.</div>
+</dd>
+<dt><span class="memberNameLink"><a href="net/milkbowl/vault2/helper/Locatable.html#blockZ--">blockZ()</a></span> - Method in class net.milkbowl.vault2.helper.<a href="net/milkbowl/vault2/helper/Locatable.html" title="class in net.milkbowl.vault2.helper">Locatable</a></dt>
+<dd>
+<div class="block">Retrieves the floor-aligned blockZ coordinate.</div>
+</dd>
 <dt><span class="memberNameLink"><a href="net/milkbowl/vault2/chat/InfoKey.html#boolKey-java.lang.String-">boolKey(String)</a></span> - Static method in class net.milkbowl.vault2.chat.<a href="net/milkbowl/vault2/chat/InfoKey.html" title="class in net.milkbowl.vault2.chat">InfoKey</a></dt>
 <dd>&nbsp;</dd>
+<dt><span class="memberNameLink"><a href="net/milkbowl/vault2/protection/claim/Claim.html#bounds--">bounds()</a></span> - Method in interface net.milkbowl.vault2.protection.claim.<a href="net/milkbowl/vault2/protection/claim/Claim.html" title="interface in net.milkbowl.vault2.protection.claim">Claim</a></dt>
+<dd>
+<div class="block">Retrieves the bounds.</div>
+</dd>
 <dt><a href="net/milkbowl/vault2/minecraft/BukkitHelper.html" title="class in net.milkbowl.vault2.minecraft"><span class="typeNameLink">BukkitHelper</span></a> - Class in <a href="net/milkbowl/vault2/minecraft/package-summary.html">net.milkbowl.vault2.minecraft</a></dt>
 <dd>
 <div class="block">A utility class designed to assist with common operations and functionalities
@@ -317,6 +357,30 @@
 </a>
 <h2 class="title">C</h2>
 <dl>
+<dt><span class="memberNameLink"><a href="net/milkbowl/vault2/protection/ProtectionUnlocked.html#canBreak-net.milkbowl.vault2.helper.subject.Subject-net.milkbowl.vault2.helper.Locatable-">canBreak(Subject, Locatable)</a></span> - Method in interface net.milkbowl.vault2.protection.<a href="net/milkbowl/vault2/protection/ProtectionUnlocked.html" title="interface in net.milkbowl.vault2.protection">ProtectionUnlocked</a></dt>
+<dd>
+<div class="block">Checks explicit permission for block_break.</div>
+</dd>
+<dt><span class="memberNameLink"><a href="net/milkbowl/vault2/protection/ProtectionUnlocked.html#canBreak-java.util.UUID-net.milkbowl.vault2.helper.Locatable-">canBreak(UUID, Locatable)</a></span> - Method in interface net.milkbowl.vault2.protection.<a href="net/milkbowl/vault2/protection/ProtectionUnlocked.html" title="interface in net.milkbowl.vault2.protection">ProtectionUnlocked</a></dt>
+<dd>
+<div class="block">Checks explicit permission using a player UUID.</div>
+</dd>
+<dt><span class="memberNameLink"><a href="net/milkbowl/vault2/protection/ProtectionUnlocked.html#canBuild-net.milkbowl.vault2.helper.subject.Subject-net.milkbowl.vault2.helper.Locatable-">canBuild(Subject, Locatable)</a></span> - Method in interface net.milkbowl.vault2.protection.<a href="net/milkbowl/vault2/protection/ProtectionUnlocked.html" title="interface in net.milkbowl.vault2.protection">ProtectionUnlocked</a></dt>
+<dd>
+<div class="block">Checks explicit permission for build.</div>
+</dd>
+<dt><span class="memberNameLink"><a href="net/milkbowl/vault2/protection/ProtectionUnlocked.html#canBuild-java.util.UUID-net.milkbowl.vault2.helper.Locatable-">canBuild(UUID, Locatable)</a></span> - Method in interface net.milkbowl.vault2.protection.<a href="net/milkbowl/vault2/protection/ProtectionUnlocked.html" title="interface in net.milkbowl.vault2.protection">ProtectionUnlocked</a></dt>
+<dd>
+<div class="block">Checks explicit permission using a player UUID.</div>
+</dd>
+<dt><span class="memberNameLink"><a href="net/milkbowl/vault2/protection/ProtectionUnlocked.html#canDamage-net.milkbowl.vault2.helper.subject.Subject-net.milkbowl.vault2.protection.actor.ProtectionActor-net.milkbowl.vault2.helper.Locatable-">canDamage(Subject, ProtectionActor, Locatable)</a></span> - Method in interface net.milkbowl.vault2.protection.<a href="net/milkbowl/vault2/protection/ProtectionUnlocked.html" title="interface in net.milkbowl.vault2.protection">ProtectionUnlocked</a></dt>
+<dd>
+<div class="block">Checks explicit permission against a target at its location.</div>
+</dd>
+<dt><span class="memberNameLink"><a href="net/milkbowl/vault2/protection/ProtectionUnlocked.html#canDamage-java.util.UUID-java.util.UUID-">canDamage(UUID, UUID)</a></span> - Method in interface net.milkbowl.vault2.protection.<a href="net/milkbowl/vault2/protection/ProtectionUnlocked.html" title="interface in net.milkbowl.vault2.protection">ProtectionUnlocked</a></dt>
+<dd>
+<div class="block"><span class="deprecatedLabel">Deprecated.</span></div>
+</dd>
 <dt><span class="memberNameLink"><a href="net/milkbowl/vault2/economy/AsyncEconomy.html#canDeposit-java.lang.String-java.util.UUID-java.math.BigDecimal-">canDeposit(String, UUID, BigDecimal)</a></span> - Method in interface net.milkbowl.vault2.economy.<a href="net/milkbowl/vault2/economy/AsyncEconomy.html" title="interface in net.milkbowl.vault2.economy">AsyncEconomy</a></dt>
 <dd>
 <div class="block">Asynchronously checks if the specified amount can be deposited into the account 
@@ -356,6 +420,30 @@
 <dt><span class="memberNameLink"><a href="net/milkbowl/vault2/economy/EconomyFutures.html#canDeposit-net.milkbowl.vault2.economy.Economy-java.lang.String-java.util.UUID-java.lang.String-java.lang.String-java.math.BigDecimal-">canDeposit(Economy, String, UUID, String, String, BigDecimal)</a></span> - Static method in class net.milkbowl.vault2.economy.<a href="net/milkbowl/vault2/economy/EconomyFutures.html" title="class in net.milkbowl.vault2.economy">EconomyFutures</a></dt>
 <dd>
 <div class="block">Determines if the specified account is eligible to receive the specified deposit.</div>
+</dd>
+<dt><span class="memberNameLink"><a href="net/milkbowl/vault2/protection/ProtectionUnlocked.html#canInteract-net.milkbowl.vault2.helper.subject.Subject-net.milkbowl.vault2.helper.Locatable-">canInteract(Subject, Locatable)</a></span> - Method in interface net.milkbowl.vault2.protection.<a href="net/milkbowl/vault2/protection/ProtectionUnlocked.html" title="interface in net.milkbowl.vault2.protection">ProtectionUnlocked</a></dt>
+<dd>
+<div class="block">Checks explicit permission for interact.</div>
+</dd>
+<dt><span class="memberNameLink"><a href="net/milkbowl/vault2/protection/ProtectionUnlocked.html#canInteract-java.util.UUID-net.milkbowl.vault2.helper.Locatable-">canInteract(UUID, Locatable)</a></span> - Method in interface net.milkbowl.vault2.protection.<a href="net/milkbowl/vault2/protection/ProtectionUnlocked.html" title="interface in net.milkbowl.vault2.protection">ProtectionUnlocked</a></dt>
+<dd>
+<div class="block">Checks explicit permission using a player UUID.</div>
+</dd>
+<dt><span class="memberNameLink"><a href="net/milkbowl/vault2/protection/ProtectionUnlocked.html#canPvp-net.milkbowl.vault2.helper.subject.Subject-net.milkbowl.vault2.protection.actor.ProtectionActor-net.milkbowl.vault2.helper.Locatable-">canPvp(Subject, ProtectionActor, Locatable)</a></span> - Method in interface net.milkbowl.vault2.protection.<a href="net/milkbowl/vault2/protection/ProtectionUnlocked.html" title="interface in net.milkbowl.vault2.protection">ProtectionUnlocked</a></dt>
+<dd>
+<div class="block">Checks explicit permission against a target at its location.</div>
+</dd>
+<dt><span class="memberNameLink"><a href="net/milkbowl/vault2/protection/ProtectionUnlocked.html#canPvp-java.util.UUID-java.util.UUID-">canPvp(UUID, UUID)</a></span> - Method in interface net.milkbowl.vault2.protection.<a href="net/milkbowl/vault2/protection/ProtectionUnlocked.html" title="interface in net.milkbowl.vault2.protection">ProtectionUnlocked</a></dt>
+<dd>
+<div class="block"><span class="deprecatedLabel">Deprecated.</span></div>
+</dd>
+<dt><span class="memberNameLink"><a href="net/milkbowl/vault2/protection/ProtectionUnlocked.html#canUse-net.milkbowl.vault2.helper.subject.Subject-net.milkbowl.vault2.helper.Locatable-">canUse(Subject, Locatable)</a></span> - Method in interface net.milkbowl.vault2.protection.<a href="net/milkbowl/vault2/protection/ProtectionUnlocked.html" title="interface in net.milkbowl.vault2.protection">ProtectionUnlocked</a></dt>
+<dd>
+<div class="block">Checks explicit permission for use.</div>
+</dd>
+<dt><span class="memberNameLink"><a href="net/milkbowl/vault2/protection/ProtectionUnlocked.html#canUse-java.util.UUID-net.milkbowl.vault2.helper.Locatable-">canUse(UUID, Locatable)</a></span> - Method in interface net.milkbowl.vault2.protection.<a href="net/milkbowl/vault2/protection/ProtectionUnlocked.html" title="interface in net.milkbowl.vault2.protection">ProtectionUnlocked</a></dt>
+<dd>
+<div class="block">Checks explicit permission using a player UUID.</div>
 </dd>
 <dt><span class="memberNameLink"><a href="net/milkbowl/vault2/economy/AsyncEconomy.html#canWithdraw-java.lang.String-java.util.UUID-java.math.BigDecimal-">canWithdraw(String, UUID, BigDecimal)</a></span> - Method in interface net.milkbowl.vault2.economy.<a href="net/milkbowl/vault2/economy/AsyncEconomy.html" title="interface in net.milkbowl.vault2.economy">AsyncEconomy</a></dt>
 <dd>
@@ -397,6 +485,18 @@
 <dd>
 <div class="block">Checks if a withdrawal can be made from the specified account in the given world and currency.</div>
 </dd>
+<dt><span class="memberNameLink"><a href="net/milkbowl/vault2/protection/ClaimUnlocked.html#capabilities--">capabilities()</a></span> - Method in interface net.milkbowl.vault2.protection.<a href="net/milkbowl/vault2/protection/ClaimUnlocked.html" title="interface in net.milkbowl.vault2.protection">ClaimUnlocked</a></dt>
+<dd>
+<div class="block">Lists supported claim operations.</div>
+</dd>
+<dt><span class="memberNameLink"><a href="net/milkbowl/vault2/protection/ProtectionUnlocked.html#capabilities--">capabilities()</a></span> - Method in interface net.milkbowl.vault2.protection.<a href="net/milkbowl/vault2/protection/ProtectionUnlocked.html" title="interface in net.milkbowl.vault2.protection">ProtectionUnlocked</a></dt>
+<dd>
+<div class="block">Lists optional capabilities.</div>
+</dd>
+<dt><span class="memberNameLink"><a href="net/milkbowl/vault2/protection/context/ProtectionContextKeys.html#CAUSE">CAUSE</a></span> - Static variable in class net.milkbowl.vault2.protection.context.<a href="net/milkbowl/vault2/protection/context/ProtectionContextKeys.html" title="class in net.milkbowl.vault2.protection.context">ProtectionContextKeys</a></dt>
+<dd>
+<div class="block">Metadata key for cause.</div>
+</dd>
 <dt><a href="net/milkbowl/vault/chat/Chat.html" title="class in net.milkbowl.vault.chat"><span class="typeNameLink">Chat</span></a> - Class in <a href="net/milkbowl/vault/chat/package-summary.html">net.milkbowl.vault.chat</a></dt>
 <dd>
 <div class="block"><span class="deprecatedLabel">Deprecated.</span>
@@ -412,6 +512,86 @@
 <div class="block">Represents a chat provider that allows customization and management of prefixes,
  suffixes, and related information for both individual subjects and groups within
  a specified context.</div>
+</dd>
+<dt><span class="memberNameLink"><a href="net/milkbowl/vault2/protection/ProtectionUnlocked.html#check-net.milkbowl.vault2.protection.context.ProtectionContext-">check(ProtectionContext)</a></span> - Method in interface net.milkbowl.vault2.protection.<a href="net/milkbowl/vault2/protection/ProtectionUnlocked.html" title="interface in net.milkbowl.vault2.protection">ProtectionUnlocked</a></dt>
+<dd>
+<div class="block">Evaluates without performing the action.</div>
+</dd>
+<dt><span class="memberNameLink"><a href="net/milkbowl/vault2/protection/ProtectionUnlocked.html#check-net.milkbowl.vault2.helper.subject.Subject-net.milkbowl.vault2.helper.Locatable-net.milkbowl.vault2.protection.ProtectionAction-">check(Subject, Locatable, ProtectionAction)</a></span> - Method in interface net.milkbowl.vault2.protection.<a href="net/milkbowl/vault2/protection/ProtectionUnlocked.html" title="interface in net.milkbowl.vault2.protection">ProtectionUnlocked</a></dt>
+<dd>
+<div class="block">Evaluates a simple subject action.</div>
+</dd>
+<dt><span class="memberNameLink"><a href="net/milkbowl/vault2/helper/Locatable.html#chunkX--">chunkX()</a></span> - Method in class net.milkbowl.vault2.helper.<a href="net/milkbowl/vault2/helper/Locatable.html" title="class in net.milkbowl.vault2.helper">Locatable</a></dt>
+<dd>
+<div class="block">Retrieves the floor-aligned chunkX coordinate.</div>
+</dd>
+<dt><span class="memberNameLink"><a href="net/milkbowl/vault2/helper/Locatable.html#chunkZ--">chunkZ()</a></span> - Method in class net.milkbowl.vault2.helper.<a href="net/milkbowl/vault2/helper/Locatable.html" title="class in net.milkbowl.vault2.helper">Locatable</a></dt>
+<dd>
+<div class="block">Retrieves the floor-aligned chunkZ coordinate.</div>
+</dd>
+<dt><a href="net/milkbowl/vault2/protection/claim/Claim.html" title="interface in net.milkbowl.vault2.protection.claim"><span class="typeNameLink">Claim</span></a> - Interface in <a href="net/milkbowl/vault2/protection/claim/package-summary.html">net.milkbowl.vault2.protection.claim</a></dt>
+<dd>
+<div class="block">Read-only claim view.</div>
+</dd>
+<dt><span class="memberNameLink"><a href="net/milkbowl/vault2/protection/management/ClaimResponse.html#claim--">claim()</a></span> - Method in interface net.milkbowl.vault2.protection.management.<a href="net/milkbowl/vault2/protection/management/ClaimResponse.html" title="interface in net.milkbowl.vault2.protection.management">ClaimResponse</a></dt>
+<dd>
+<div class="block">Retrieves the resulting claim if available.</div>
+</dd>
+<dt><span class="memberNameLink"><a href="net/milkbowl/vault2/protection/ProtectionUnlocked.html#claim--">claim()</a></span> - Method in interface net.milkbowl.vault2.protection.<a href="net/milkbowl/vault2/protection/ProtectionUnlocked.html" title="interface in net.milkbowl.vault2.protection">ProtectionUnlocked</a></dt>
+<dd>
+<div class="block">Retrieves optional claim service.</div>
+</dd>
+<dt><a href="net/milkbowl/vault2/protection/claim/ClaimBounds.html" title="interface in net.milkbowl.vault2.protection.claim"><span class="typeNameLink">ClaimBounds</span></a> - Interface in <a href="net/milkbowl/vault2/protection/claim/package-summary.html">net.milkbowl.vault2.protection.claim</a></dt>
+<dd>
+<div class="block">Spatial geometry of a claim.</div>
+</dd>
+<dt><a href="net/milkbowl/vault2/protection/claim/ClaimCapability.html" title="enum in net.milkbowl.vault2.protection.claim"><span class="typeNameLink">ClaimCapability</span></a> - Enum in <a href="net/milkbowl/vault2/protection/claim/package-summary.html">net.milkbowl.vault2.protection.claim</a></dt>
+<dd>
+<div class="block">Optional claim query capabilities.</div>
+</dd>
+<dt><a href="net/milkbowl/vault2/protection/management/ClaimManagement.html" title="interface in net.milkbowl.vault2.protection.management"><span class="typeNameLink">ClaimManagement</span></a> - Interface in <a href="net/milkbowl/vault2/protection/management/package-summary.html">net.milkbowl.vault2.protection.management</a></dt>
+<dd>
+<div class="block">Optional mutation service.</div>
+</dd>
+<dt><a href="net/milkbowl/vault2/protection/claim/ClaimMember.html" title="interface in net.milkbowl.vault2.protection.claim"><span class="typeNameLink">ClaimMember</span></a> - Interface in <a href="net/milkbowl/vault2/protection/claim/package-summary.html">net.milkbowl.vault2.protection.claim</a></dt>
+<dd>
+<div class="block">Subject and its native roles within a claim.</div>
+</dd>
+<dt><a href="net/milkbowl/vault2/protection/management/ClaimOperation.html" title="enum in net.milkbowl.vault2.protection.management"><span class="typeNameLink">ClaimOperation</span></a> - Enum in <a href="net/milkbowl/vault2/protection/management/package-summary.html">net.milkbowl.vault2.protection.management</a></dt>
+<dd>
+<div class="block">Optional claim mutation operations.</div>
+</dd>
+<dt><a href="net/milkbowl/vault2/protection/management/ClaimResponse.html" title="interface in net.milkbowl.vault2.protection.management"><span class="typeNameLink">ClaimResponse</span></a> - Interface in <a href="net/milkbowl/vault2/protection/management/package-summary.html">net.milkbowl.vault2.protection.management</a></dt>
+<dd>
+<div class="block">Result of a claim mutation.</div>
+</dd>
+<dt><a href="net/milkbowl/vault2/protection/claim/ClaimRole.html" title="interface in net.milkbowl.vault2.protection.claim"><span class="typeNameLink">ClaimRole</span></a> - Interface in <a href="net/milkbowl/vault2/protection/claim/package-summary.html">net.milkbowl.vault2.protection.claim</a></dt>
+<dd>
+<div class="block">Native role identity and portable classification.</div>
+</dd>
+<dt><a href="net/milkbowl/vault2/protection/claim/ClaimRoleType.html" title="enum in net.milkbowl.vault2.protection.claim"><span class="typeNameLink">ClaimRoleType</span></a> - Enum in <a href="net/milkbowl/vault2/protection/claim/package-summary.html">net.milkbowl.vault2.protection.claim</a></dt>
+<dd>
+<div class="block">Portable classification of native roles.</div>
+</dd>
+<dt><a href="net/milkbowl/vault2/protection/management/ClaimStatus.html" title="enum in net.milkbowl.vault2.protection.management"><span class="typeNameLink">ClaimStatus</span></a> - Enum in <a href="net/milkbowl/vault2/protection/management/package-summary.html">net.milkbowl.vault2.protection.management</a></dt>
+<dd>
+<div class="block">Outcome of a claim mutation.</div>
+</dd>
+<dt><a href="net/milkbowl/vault2/protection/claim/ClaimType.html" title="enum in net.milkbowl.vault2.protection.claim"><span class="typeNameLink">ClaimType</span></a> - Enum in <a href="net/milkbowl/vault2/protection/claim/package-summary.html">net.milkbowl.vault2.protection.claim</a></dt>
+<dd>
+<div class="block">General classification of protected territory.</div>
+</dd>
+<dt><a href="net/milkbowl/vault2/protection/ClaimUnlocked.html" title="interface in net.milkbowl.vault2.protection"><span class="typeNameLink">ClaimUnlocked</span></a> - Interface in <a href="net/milkbowl/vault2/protection/package-summary.html">net.milkbowl.vault2.protection</a></dt>
+<dd>
+<div class="block">Claim discovery service.</div>
+</dd>
+<dt><span class="memberNameLink"><a href="net/milkbowl/vault2/protection/claim/Claim.html#contains-net.milkbowl.vault2.helper.Locatable-">contains(Locatable)</a></span> - Method in interface net.milkbowl.vault2.protection.claim.<a href="net/milkbowl/vault2/protection/claim/Claim.html" title="interface in net.milkbowl.vault2.protection.claim">Claim</a></dt>
+<dd>
+<div class="block">Tests actual territory membership, not merely its bounding box.</div>
+</dd>
+<dt><span class="memberNameLink"><a href="net/milkbowl/vault2/protection/claim/ClaimBounds.html#contains-net.milkbowl.vault2.helper.Locatable-">contains(Locatable)</a></span> - Method in interface net.milkbowl.vault2.protection.claim.<a href="net/milkbowl/vault2/protection/claim/ClaimBounds.html" title="interface in net.milkbowl.vault2.protection.claim">ClaimBounds</a></dt>
+<dd>
+<div class="block">Tests actual geometry membership.</div>
 </dd>
 <dt><a href="net/milkbowl/vault2/helper/context/Context.html" title="class in net.milkbowl.vault2.helper.context"><span class="typeNameLink">Context</span></a> - Class in <a href="net/milkbowl/vault2/helper/context/package-summary.html">net.milkbowl.vault2.helper.context</a></dt>
 <dd>
@@ -435,12 +615,20 @@
 <dd>
 <div class="block">Constructs a new Context object with the specified context values and lookup mode.</div>
 </dd>
+<dt><span class="memberNameLink"><a href="net/milkbowl/vault2/protection/context/ProtectionContext.html#context--">context()</a></span> - Method in class net.milkbowl.vault2.protection.context.<a href="net/milkbowl/vault2/protection/context/ProtectionContext.html" title="class in net.milkbowl.vault2.protection.context">ProtectionContext</a></dt>
+<dd>
+<div class="block">Retrieves the context.</div>
+</dd>
 <dt><a href="net/milkbowl/vault2/helper/context/ContextKeys.html" title="class in net.milkbowl.vault2.helper.context"><span class="typeNameLink">ContextKeys</span></a> - Class in <a href="net/milkbowl/vault2/helper/context/package-summary.html">net.milkbowl.vault2.helper.context</a></dt>
 <dd>
 <div class="block">Provides predefined keys used for defining or interacting with various contexts.</div>
 </dd>
 <dt><span class="memberNameLink"><a href="net/milkbowl/vault2/helper/context/ContextKeys.html#ContextKeys--">ContextKeys()</a></span> - Constructor for class net.milkbowl.vault2.helper.context.<a href="net/milkbowl/vault2/helper/context/ContextKeys.html" title="class in net.milkbowl.vault2.helper.context">ContextKeys</a></dt>
 <dd>&nbsp;</dd>
+<dt><span class="memberNameLink"><a href="net/milkbowl/vault2/helper/Locatable.html#copy--">copy()</a></span> - Method in class net.milkbowl.vault2.helper.<a href="net/milkbowl/vault2/helper/Locatable.html" title="class in net.milkbowl.vault2.helper">Locatable</a></dt>
+<dd>
+<div class="block">Copies this mutable location.</div>
+</dd>
 <dt><span class="memberNameLink"><a href="net/milkbowl/vault2/permission/PermissionUnlocked.html#copyGroups-net.milkbowl.vault2.helper.context.Context-net.milkbowl.vault2.helper.subject.Subject-net.milkbowl.vault2.helper.subject.Subject-">copyGroups(Context, Subject, Subject)</a></span> - Method in interface net.milkbowl.vault2.permission.<a href="net/milkbowl/vault2/permission/PermissionUnlocked.html" title="interface in net.milkbowl.vault2.permission">PermissionUnlocked</a></dt>
 <dd>
 <div class="block">Copies all groups from the source subject to the target subject.</div>
@@ -472,6 +660,10 @@
 <dt><span class="memberNameLink"><a href="net/milkbowl/vault2/chat/ChatUnlocked.html#copySuffixAsync-net.milkbowl.vault2.helper.context.Context-net.milkbowl.vault2.helper.subject.Subject-net.milkbowl.vault2.helper.subject.Subject-">copySuffixAsync(Context, Subject, Subject)</a></span> - Method in interface net.milkbowl.vault2.chat.<a href="net/milkbowl/vault2/chat/ChatUnlocked.html" title="interface in net.milkbowl.vault2.chat">ChatUnlocked</a></dt>
 <dd>
 <div class="block">Asynchronously copies the suffix from one subject to another in the provided context.</div>
+</dd>
+<dt><span class="memberNameLink"><a href="net/milkbowl/vault2/protection/management/ClaimManagement.html#create-net.milkbowl.vault2.helper.subject.Subject-net.milkbowl.vault2.protection.claim.ClaimBounds-net.milkbowl.vault2.helper.subject.Subject-java.lang.String-">create(Subject, ClaimBounds, Subject, String)</a></span> - Method in interface net.milkbowl.vault2.protection.management.<a href="net/milkbowl/vault2/protection/management/ClaimManagement.html" title="interface in net.milkbowl.vault2.protection.management">ClaimManagement</a></dt>
+<dd>
+<div class="block">Creates a claim.</div>
 </dd>
 <dt><span class="memberNameLink"><a href="net/milkbowl/vault2/economy/AsyncEconomy.html#createAccount-java.util.UUID-java.lang.String-boolean-">createAccount(UUID, String, boolean)</a></span> - Method in interface net.milkbowl.vault2.economy.<a href="net/milkbowl/vault2/economy/AsyncEconomy.html" title="interface in net.milkbowl.vault2.economy">AsyncEconomy</a></dt>
 <dd>
@@ -585,6 +777,14 @@
 </a>
 <h2 class="title">D</h2>
 <dl>
+<dt><span class="memberNameLink"><a href="net/milkbowl/vault2/protection/context/ProtectionContextKeys.html#DAMAGE_TYPE">DAMAGE_TYPE</a></span> - Static variable in class net.milkbowl.vault2.protection.context.<a href="net/milkbowl/vault2/protection/context/ProtectionContextKeys.html" title="class in net.milkbowl.vault2.protection.context">ProtectionContextKeys</a></dt>
+<dd>
+<div class="block">Metadata key for damage type.</div>
+</dd>
+<dt><span class="memberNameLink"><a href="net/milkbowl/vault2/protection/ProtectionResponse.html#decision--">decision()</a></span> - Method in class net.milkbowl.vault2.protection.<a href="net/milkbowl/vault2/protection/ProtectionResponse.html" title="class in net.milkbowl.vault2.protection">ProtectionResponse</a></dt>
+<dd>
+<div class="block">Retrieves the decision.</div>
+</dd>
 <dt><span class="memberNameLink"><a href="net/milkbowl/vault2/economy/Economy.html#defaultCurrencyNamePlural-java.lang.String-">defaultCurrencyNamePlural(String)</a></span> - Method in interface net.milkbowl.vault2.economy.<a href="net/milkbowl/vault2/economy/Economy.html" title="interface in net.milkbowl.vault2.economy">Economy</a></dt>
 <dd>
 <div class="block">Returns the name of the default currency in plural form.</div>
@@ -592,6 +792,14 @@
 <dt><span class="memberNameLink"><a href="net/milkbowl/vault2/economy/Economy.html#defaultCurrencyNameSingular-java.lang.String-">defaultCurrencyNameSingular(String)</a></span> - Method in interface net.milkbowl.vault2.economy.<a href="net/milkbowl/vault2/economy/Economy.html" title="interface in net.milkbowl.vault2.economy">Economy</a></dt>
 <dd>
 <div class="block">Returns the name of the default currency in singular form.</div>
+</dd>
+<dt><span class="memberNameLink"><a href="net/milkbowl/vault2/protection/ProtectionResponse.html#defined--">defined()</a></span> - Method in class net.milkbowl.vault2.protection.<a href="net/milkbowl/vault2/protection/ProtectionResponse.html" title="class in net.milkbowl.vault2.protection">ProtectionResponse</a></dt>
+<dd>
+<div class="block">Checks whether a decision was reached.</div>
+</dd>
+<dt><span class="memberNameLink"><a href="net/milkbowl/vault2/protection/management/ClaimManagement.html#delete-net.milkbowl.vault2.helper.subject.Subject-java.lang.String-">delete(Subject, String)</a></span> - Method in interface net.milkbowl.vault2.protection.management.<a href="net/milkbowl/vault2/protection/management/ClaimManagement.html" title="interface in net.milkbowl.vault2.protection.management">ClaimManagement</a></dt>
+<dd>
+<div class="block">Deletes a claim.</div>
 </dd>
 <dt><span class="memberNameLink"><a href="net/milkbowl/vault2/economy/AsyncEconomy.html#deleteAccount-java.lang.String-java.util.UUID-">deleteAccount(String, UUID)</a></span> - Method in interface net.milkbowl.vault2.economy.<a href="net/milkbowl/vault2/economy/AsyncEconomy.html" title="interface in net.milkbowl.vault2.economy">AsyncEconomy</a></dt>
 <dd>
@@ -609,6 +817,10 @@
 <dd>
 <div class="block"><span class="deprecatedLabel">Deprecated.</span></div>
 <div class="block">Deletes a bank account with the specified name.</div>
+</dd>
+<dt><span class="memberNameLink"><a href="net/milkbowl/vault2/protection/ProtectionResponse.html#denied--">denied()</a></span> - Method in class net.milkbowl.vault2.protection.<a href="net/milkbowl/vault2/protection/ProtectionResponse.html" title="class in net.milkbowl.vault2.protection">ProtectionResponse</a></dt>
+<dd>
+<div class="block">Checks explicit denial.</div>
 </dd>
 <dt><span class="memberNameLink"><a href="net/milkbowl/vault2/economy/AsyncEconomy.html#deposit-java.lang.String-java.util.UUID-java.math.BigDecimal-">deposit(String, UUID, BigDecimal)</a></span> - Method in interface net.milkbowl.vault2.economy.<a href="net/milkbowl/vault2/economy/AsyncEconomy.html" title="interface in net.milkbowl.vault2.economy">AsyncEconomy</a></dt>
 <dd>
@@ -725,6 +937,10 @@
 <dd>
 <div class="block">Enum for types of Responses indicating the status of a method call.</div>
 </dd>
+<dt><span class="memberNameLink"><a href="net/milkbowl/vault2/protection/context/ProtectionContextKeys.html#ENTITY_TYPE">ENTITY_TYPE</a></span> - Static variable in class net.milkbowl.vault2.protection.context.<a href="net/milkbowl/vault2/protection/context/ProtectionContextKeys.html" title="class in net.milkbowl.vault2.protection.context">ProtectionContextKeys</a></dt>
+<dd>
+<div class="block">Metadata key for entity type.</div>
+</dd>
 <dt><span class="memberNameLink"><a href="net/milkbowl/vault/economy/EconomyResponse.html#errorMessage">errorMessage</a></span> - Variable in class net.milkbowl.vault.economy.<a href="net/milkbowl/vault/economy/EconomyResponse.html" title="class in net.milkbowl.vault.economy">EconomyResponse</a></dt>
 <dd>
 <div class="block"><span class="deprecatedLabel">Deprecated.</span></div>
@@ -791,6 +1007,10 @@
 <dd>
 <div class="block">Retrieves the number of fractional digits for the specified currency associated with the given
  plugin.</div>
+</dd>
+<dt><span class="memberNameLink"><a href="net/milkbowl/vault2/minecraft/BukkitHelper.html#fromLocatable-net.milkbowl.vault2.helper.Locatable-">fromLocatable(Locatable)</a></span> - Static method in class net.milkbowl.vault2.minecraft.<a href="net/milkbowl/vault2/minecraft/BukkitHelper.html" title="class in net.milkbowl.vault2.minecraft">BukkitHelper</a></dt>
+<dd>
+<div class="block">Converts a <a href="net/milkbowl/vault2/helper/Locatable.html" title="class in net.milkbowl.vault2.helper"><code>Locatable</code></a> instance into a Bukkit <code>Location</code>.</div>
 </dd>
 <dt><span class="memberNameLink"><a href="net/milkbowl/vault2/minecraft/BukkitHelper.html#fromPlayer-org.bukkit.OfflinePlayer-">fromPlayer(OfflinePlayer)</a></span> - Static method in class net.milkbowl.vault2.minecraft.<a href="net/milkbowl/vault2/minecraft/BukkitHelper.html" title="class in net.milkbowl.vault2.minecraft">BukkitHelper</a></dt>
 <dd>
@@ -884,6 +1104,34 @@
 <dd>
 <div class="block"><span class="deprecatedLabel">Deprecated.</span></div>
 <div class="block">Gets the list of banks</div>
+</dd>
+<dt><span class="memberNameLink"><a href="net/milkbowl/vault2/protection/ClaimUnlocked.html#getChildren-net.milkbowl.vault2.protection.claim.Claim-">getChildren(Claim)</a></span> - Method in interface net.milkbowl.vault2.protection.<a href="net/milkbowl/vault2/protection/ClaimUnlocked.html" title="interface in net.milkbowl.vault2.protection">ClaimUnlocked</a></dt>
+<dd>
+<div class="block">Performs getChildren lookup.</div>
+</dd>
+<dt><span class="memberNameLink"><a href="net/milkbowl/vault2/protection/ClaimUnlocked.html#getClaim-java.lang.String-">getClaim(String)</a></span> - Method in interface net.milkbowl.vault2.protection.<a href="net/milkbowl/vault2/protection/ClaimUnlocked.html" title="interface in net.milkbowl.vault2.protection">ClaimUnlocked</a></dt>
+<dd>
+<div class="block">Performs getClaim lookup.</div>
+</dd>
+<dt><span class="memberNameLink"><a href="net/milkbowl/vault2/protection/ClaimUnlocked.html#getClaimsAt-net.milkbowl.vault2.helper.Locatable-">getClaimsAt(Locatable)</a></span> - Method in interface net.milkbowl.vault2.protection.<a href="net/milkbowl/vault2/protection/ClaimUnlocked.html" title="interface in net.milkbowl.vault2.protection">ClaimUnlocked</a></dt>
+<dd>
+<div class="block">Retrieves all applicable claims, including overlaps and subdivisions.</div>
+</dd>
+<dt><span class="memberNameLink"><a href="net/milkbowl/vault2/protection/ClaimUnlocked.html#getClaimsByMember-net.milkbowl.vault2.helper.subject.Subject-">getClaimsByMember(Subject)</a></span> - Method in interface net.milkbowl.vault2.protection.<a href="net/milkbowl/vault2/protection/ClaimUnlocked.html" title="interface in net.milkbowl.vault2.protection">ClaimUnlocked</a></dt>
+<dd>
+<div class="block">Performs getClaimsByMember lookup.</div>
+</dd>
+<dt><span class="memberNameLink"><a href="net/milkbowl/vault2/protection/ClaimUnlocked.html#getClaimsByOwner-net.milkbowl.vault2.helper.subject.Subject-">getClaimsByOwner(Subject)</a></span> - Method in interface net.milkbowl.vault2.protection.<a href="net/milkbowl/vault2/protection/ClaimUnlocked.html" title="interface in net.milkbowl.vault2.protection">ClaimUnlocked</a></dt>
+<dd>
+<div class="block">Performs getClaimsByOwner lookup.</div>
+</dd>
+<dt><span class="memberNameLink"><a href="net/milkbowl/vault2/protection/ClaimUnlocked.html#getClaimsIntersecting-net.milkbowl.vault2.protection.claim.ClaimBounds-">getClaimsIntersecting(ClaimBounds)</a></span> - Method in interface net.milkbowl.vault2.protection.<a href="net/milkbowl/vault2/protection/ClaimUnlocked.html" title="interface in net.milkbowl.vault2.protection">ClaimUnlocked</a></dt>
+<dd>
+<div class="block">Performs getClaimsIntersecting lookup.</div>
+</dd>
+<dt><span class="memberNameLink"><a href="net/milkbowl/vault2/protection/ClaimUnlocked.html#getClaimsInWorld-java.lang.String-">getClaimsInWorld(String)</a></span> - Method in interface net.milkbowl.vault2.protection.<a href="net/milkbowl/vault2/protection/ClaimUnlocked.html" title="interface in net.milkbowl.vault2.protection">ClaimUnlocked</a></dt>
+<dd>
+<div class="block">Performs getClaimsInWorld lookup.</div>
 </dd>
 <dt><span class="memberNameLink"><a href="net/milkbowl/vault2/economy/Economy.html#getDefaultCurrency-java.lang.String-">getDefaultCurrency(String)</a></span> - Method in interface net.milkbowl.vault2.economy.<a href="net/milkbowl/vault2/economy/Economy.html" title="interface in net.milkbowl.vault2.economy">Economy</a></dt>
 <dd>
@@ -994,9 +1242,17 @@
 <dd>
 <div class="block">Retrieves the name of this permission provider.</div>
 </dd>
+<dt><span class="memberNameLink"><a href="net/milkbowl/vault2/protection/ProtectionUnlocked.html#getName--">getName()</a></span> - Method in interface net.milkbowl.vault2.protection.<a href="net/milkbowl/vault2/protection/ProtectionUnlocked.html" title="interface in net.milkbowl.vault2.protection">ProtectionUnlocked</a></dt>
+<dd>
+<div class="block">Retrieves provider identity.</div>
+</dd>
 <dt><span class="memberNameLink"><a href="net/milkbowl/vault2/chat/ChatUnlocked.html#getOrDefault-net.milkbowl.vault2.helper.context.Context-net.milkbowl.vault2.helper.subject.Subject-net.milkbowl.vault2.chat.InfoKey-T-">getOrDefault(Context, Subject, InfoKey&lt;T&gt;, T)</a></span> - Method in interface net.milkbowl.vault2.chat.<a href="net/milkbowl/vault2/chat/ChatUnlocked.html" title="interface in net.milkbowl.vault2.chat">ChatUnlocked</a></dt>
 <dd>
 <div class="block">Retrieves the value associated with the specified key for the given subject within the provided context.</div>
+</dd>
+<dt><span class="memberNameLink"><a href="net/milkbowl/vault2/protection/ClaimUnlocked.html#getParent-net.milkbowl.vault2.protection.claim.Claim-">getParent(Claim)</a></span> - Method in interface net.milkbowl.vault2.protection.<a href="net/milkbowl/vault2/protection/ClaimUnlocked.html" title="interface in net.milkbowl.vault2.protection">ClaimUnlocked</a></dt>
+<dd>
+<div class="block">Performs getParent lookup.</div>
 </dd>
 <dt><span class="memberNameLink"><a href="net/milkbowl/vault/chat/Chat.html#getPlayerGroups-java.lang.String-org.bukkit.OfflinePlayer-">getPlayerGroups(String, OfflinePlayer)</a></span> - Method in class net.milkbowl.vault.chat.<a href="net/milkbowl/vault/chat/Chat.html" title="class in net.milkbowl.vault.chat">Chat</a></dt>
 <dd>
@@ -1292,6 +1548,10 @@
 <dd>
 <div class="block">Creates a <code>Subject</code> instance representing a group using the given group name.</div>
 </dd>
+<dt><span class="memberNameLink"><a href="net/milkbowl/vault2/helper/subject/Subject.html#group-java.lang.String-java.lang.String-">group(String, String)</a></span> - Static method in class net.milkbowl.vault2.helper.subject.<a href="net/milkbowl/vault2/helper/subject/Subject.html" title="class in net.milkbowl.vault2.helper.subject">Subject</a></dt>
+<dd>
+<div class="block">Creates a group with a distinct identifier and display name.</div>
+</dd>
 <dt><span class="memberNameLink"><a href="net/milkbowl/vault/permission/Permission.html#groupAdd-java.lang.String-java.lang.String-java.lang.String-">groupAdd(String, String, String)</a></span> - Method in class net.milkbowl.vault.permission.<a href="net/milkbowl/vault/permission/Permission.html" title="class in net.milkbowl.vault.permission">Permission</a></dt>
 <dd>
 <div class="block"><span class="deprecatedLabel">Deprecated.</span></div>
@@ -1356,6 +1616,10 @@
 </a>
 <h2 class="title">H</h2>
 <dl>
+<dt><span class="memberNameLink"><a href="net/milkbowl/vault2/protection/context/ProtectionContextKeys.html#HAND">HAND</a></span> - Static variable in class net.milkbowl.vault2.protection.context.<a href="net/milkbowl/vault2/protection/context/ProtectionContextKeys.html" title="class in net.milkbowl.vault2.protection.context">ProtectionContextKeys</a></dt>
+<dd>
+<div class="block">Metadata key for hand.</div>
+</dd>
 <dt><span class="memberNameLink"><a href="net/milkbowl/vault/economy/AbstractEconomy.html#has-org.bukkit.OfflinePlayer-double-">has(OfflinePlayer, double)</a></span> - Method in class net.milkbowl.vault.economy.<a href="net/milkbowl/vault/economy/AbstractEconomy.html" title="class in net.milkbowl.vault.economy">AbstractEconomy</a></dt>
 <dd>&nbsp;</dd>
 <dt><span class="memberNameLink"><a href="net/milkbowl/vault/economy/AbstractEconomy.html#has-org.bukkit.OfflinePlayer-java.lang.String-double-">has(OfflinePlayer, String, double)</a></span> - Method in class net.milkbowl.vault.economy.<a href="net/milkbowl/vault/economy/AbstractEconomy.html" title="class in net.milkbowl.vault.economy">AbstractEconomy</a></dt>
@@ -1523,6 +1787,10 @@
 <div class="block"><span class="deprecatedLabel">Deprecated.</span></div>
 <div class="block">Returns true if the given implementation supports banks.</div>
 </dd>
+<dt><span class="memberNameLink"><a href="net/milkbowl/vault2/protection/ClaimUnlocked.html#hasClaim-net.milkbowl.vault2.helper.Locatable-">hasClaim(Locatable)</a></span> - Method in interface net.milkbowl.vault2.protection.<a href="net/milkbowl/vault2/protection/ClaimUnlocked.html" title="interface in net.milkbowl.vault2.protection">ClaimUnlocked</a></dt>
+<dd>
+<div class="block">Checks whether any claim exists.</div>
+</dd>
 <dt><span class="memberNameLink"><a href="net/milkbowl/vault2/economy/Economy.html#hasCurrency-java.lang.String-">hasCurrency(String)</a></span> - Method in interface net.milkbowl.vault2.economy.<a href="net/milkbowl/vault2/economy/Economy.html" title="interface in net.milkbowl.vault2.economy">Economy</a></dt>
 <dd>
 <div class="block">Returns true if a currency with the specified name exists.</div>
@@ -1565,6 +1833,18 @@
 <dl>
 <dt><span class="memberNameLink"><a href="net/milkbowl/vault2/helper/subject/Subject.html#identifier--">identifier()</a></span> - Method in class net.milkbowl.vault2.helper.subject.<a href="net/milkbowl/vault2/helper/subject/Subject.html" title="class in net.milkbowl.vault2.helper.subject">Subject</a></dt>
 <dd>&nbsp;</dd>
+<dt><span class="memberNameLink"><a href="net/milkbowl/vault2/protection/actor/ProtectionActor.html#identifier--">identifier()</a></span> - Method in class net.milkbowl.vault2.protection.actor.<a href="net/milkbowl/vault2/protection/actor/ProtectionActor.html" title="class in net.milkbowl.vault2.protection.actor">ProtectionActor</a></dt>
+<dd>
+<div class="block">Retrieves the identifier.</div>
+</dd>
+<dt><span class="memberNameLink"><a href="net/milkbowl/vault2/protection/claim/Claim.html#identifier--">identifier()</a></span> - Method in interface net.milkbowl.vault2.protection.claim.<a href="net/milkbowl/vault2/protection/claim/Claim.html" title="interface in net.milkbowl.vault2.protection.claim">Claim</a></dt>
+<dd>
+<div class="block">Retrieves the identifier.</div>
+</dd>
+<dt><span class="memberNameLink"><a href="net/milkbowl/vault2/protection/claim/ClaimRole.html#identifier--">identifier()</a></span> - Method in interface net.milkbowl.vault2.protection.claim.<a href="net/milkbowl/vault2/protection/claim/ClaimRole.html" title="interface in net.milkbowl.vault2.protection.claim">ClaimRole</a></dt>
+<dd>
+<div class="block">Retrieves the identifier.</div>
+</dd>
 <dt><a href="net/milkbowl/vault2/chat/InfoKey.html" title="class in net.milkbowl.vault2.chat"><span class="typeNameLink">InfoKey</span></a>&lt;<a href="net/milkbowl/vault2/chat/InfoKey.html" title="type parameter in InfoKey">T</a>&gt; - Class in <a href="net/milkbowl/vault2/chat/package-summary.html">net.milkbowl.vault2.chat</a></dt>
 <dd>
 <div class="block">Represents a key structure used to store and organize information.</div>
@@ -1586,6 +1866,10 @@
 <dt><span class="memberNameLink"><a href="net/milkbowl/vault2/permission/PermissionUnlocked.html#inGroupAsync-net.milkbowl.vault2.helper.context.Context-net.milkbowl.vault2.helper.subject.Subject-java.lang.String-">inGroupAsync(Context, Subject, String)</a></span> - Method in interface net.milkbowl.vault2.permission.<a href="net/milkbowl/vault2/permission/PermissionUnlocked.html" title="interface in net.milkbowl.vault2.permission">PermissionUnlocked</a></dt>
 <dd>
 <div class="block">Asynchronously checks if the given subject is part of the specified group within the provided context.</div>
+</dd>
+<dt><span class="memberNameLink"><a href="net/milkbowl/vault2/protection/context/ProtectionContextKeys.html#INTERACTION_TYPE">INTERACTION_TYPE</a></span> - Static variable in class net.milkbowl.vault2.protection.context.<a href="net/milkbowl/vault2/protection/context/ProtectionContextKeys.html" title="class in net.milkbowl.vault2.protection.context">ProtectionContextKeys</a></dt>
+<dd>
+<div class="block">Metadata key for interaction type.</div>
 </dd>
 <dt><span class="memberNameLink"><a href="net/milkbowl/vault2/chat/InfoKey.html#intKey-java.lang.String-">intKey(String)</a></span> - Static method in class net.milkbowl.vault2.chat.<a href="net/milkbowl/vault2/chat/InfoKey.html" title="class in net.milkbowl.vault2.chat">InfoKey</a></dt>
 <dd>&nbsp;</dd>
@@ -1667,12 +1951,48 @@
 <dd>
 <div class="block">Checks whether this permission provider is enabled.</div>
 </dd>
+<dt><span class="memberNameLink"><a href="net/milkbowl/vault2/protection/ProtectionUnlocked.html#isEnabled--">isEnabled()</a></span> - Method in interface net.milkbowl.vault2.protection.<a href="net/milkbowl/vault2/protection/ProtectionUnlocked.html" title="interface in net.milkbowl.vault2.protection">ProtectionUnlocked</a></dt>
+<dd>
+<div class="block">Checks provider availability.</div>
+</dd>
+<dt><span class="memberNameLink"><a href="net/milkbowl/vault2/helper/subject/Subject.html#isGroup--">isGroup()</a></span> - Method in class net.milkbowl.vault2.helper.subject.<a href="net/milkbowl/vault2/helper/subject/Subject.html" title="class in net.milkbowl.vault2.helper.subject">Subject</a></dt>
+<dd>
+<div class="block">Checks subject classification.</div>
+</dd>
+<dt><span class="memberNameLink"><a href="net/milkbowl/vault2/helper/subject/Subject.html#isPlayer--">isPlayer()</a></span> - Method in class net.milkbowl.vault2.helper.subject.<a href="net/milkbowl/vault2/helper/subject/Subject.html" title="class in net.milkbowl.vault2.helper.subject">Subject</a></dt>
+<dd>
+<div class="block">Checks subject classification.</div>
+</dd>
+<dt><span class="memberNameLink"><a href="net/milkbowl/vault2/protection/claim/ClaimBounds.html#isThreeDimensional--">isThreeDimensional()</a></span> - Method in interface net.milkbowl.vault2.protection.claim.<a href="net/milkbowl/vault2/protection/claim/ClaimBounds.html" title="interface in net.milkbowl.vault2.protection.claim">ClaimBounds</a></dt>
+<dd>
+<div class="block">Checks whether vertical bounds apply.</div>
+</dd>
+<dt><span class="memberNameLink"><a href="net/milkbowl/vault2/protection/context/ProtectionContextKeys.html#ITEM_TYPE">ITEM_TYPE</a></span> - Static variable in class net.milkbowl.vault2.protection.context.<a href="net/milkbowl/vault2/protection/context/ProtectionContextKeys.html" title="class in net.milkbowl.vault2.protection.context">ProtectionContextKeys</a></dt>
+<dd>
+<div class="block">Metadata key for item type.</div>
+</dd>
 </dl>
 <a name="I:L">
 <!--   -->
 </a>
 <h2 class="title">L</h2>
 <dl>
+<dt><a href="net/milkbowl/vault2/helper/Locatable.html" title="class in net.milkbowl.vault2.helper"><span class="typeNameLink">Locatable</span></a> - Class in <a href="net/milkbowl/vault2/helper/package-summary.html">net.milkbowl.vault2.helper</a></dt>
+<dd>
+<div class="block">Locatable</div>
+</dd>
+<dt><span class="memberNameLink"><a href="net/milkbowl/vault2/helper/Locatable.html#Locatable-java.lang.String-double-double-double-">Locatable(String, double, double, double)</a></span> - Constructor for class net.milkbowl.vault2.helper.<a href="net/milkbowl/vault2/helper/Locatable.html" title="class in net.milkbowl.vault2.helper">Locatable</a></dt>
+<dd>&nbsp;</dd>
+<dt><span class="memberNameLink"><a href="net/milkbowl/vault2/helper/Locatable.html#Locatable-java.lang.String-double-double-double-float-float-">Locatable(String, double, double, double, float, float)</a></span> - Constructor for class net.milkbowl.vault2.helper.<a href="net/milkbowl/vault2/helper/Locatable.html" title="class in net.milkbowl.vault2.helper">Locatable</a></dt>
+<dd>&nbsp;</dd>
+<dt><span class="memberNameLink"><a href="net/milkbowl/vault2/protection/actor/ProtectionActor.html#location--">location()</a></span> - Method in class net.milkbowl.vault2.protection.actor.<a href="net/milkbowl/vault2/protection/actor/ProtectionActor.html" title="class in net.milkbowl.vault2.protection.actor">ProtectionActor</a></dt>
+<dd>
+<div class="block">Retrieves the location.</div>
+</dd>
+<dt><span class="memberNameLink"><a href="net/milkbowl/vault2/protection/context/ProtectionContext.html#location--">location()</a></span> - Method in class net.milkbowl.vault2.protection.context.<a href="net/milkbowl/vault2/protection/context/ProtectionContext.html" title="class in net.milkbowl.vault2.protection.context">ProtectionContext</a></dt>
+<dd>
+<div class="block">Retrieves the location.</div>
+</dd>
 <dt><span class="memberNameLink"><a href="net/milkbowl/vault/permission/Permission.html#log">log</a></span> - Static variable in class net.milkbowl.vault.permission.<a href="net/milkbowl/vault/permission/Permission.html" title="class in net.milkbowl.vault.permission">Permission</a></dt>
 <dd>
 <div class="block"><span class="deprecatedLabel">Deprecated.</span></div>
@@ -1691,6 +2011,34 @@
 </a>
 <h2 class="title">M</h2>
 <dl>
+<dt><span class="memberNameLink"><a href="net/milkbowl/vault2/protection/ClaimUnlocked.html#management--">management()</a></span> - Method in interface net.milkbowl.vault2.protection.<a href="net/milkbowl/vault2/protection/ClaimUnlocked.html" title="interface in net.milkbowl.vault2.protection">ClaimUnlocked</a></dt>
+<dd>
+<div class="block">Retrieves optional mutation service.</div>
+</dd>
+<dt><span class="memberNameLink"><a href="net/milkbowl/vault2/protection/claim/ClaimBounds.html#maximum--">maximum()</a></span> - Method in interface net.milkbowl.vault2.protection.claim.<a href="net/milkbowl/vault2/protection/claim/ClaimBounds.html" title="interface in net.milkbowl.vault2.protection.claim">ClaimBounds</a></dt>
+<dd>
+<div class="block">Retrieves a defensive copy of the maximum bounding corner.</div>
+</dd>
+<dt><span class="memberNameLink"><a href="net/milkbowl/vault2/protection/claim/Claim.html#members--">members()</a></span> - Method in interface net.milkbowl.vault2.protection.claim.<a href="net/milkbowl/vault2/protection/claim/Claim.html" title="interface in net.milkbowl.vault2.protection.claim">Claim</a></dt>
+<dd>
+<div class="block">Retrieves members; collections and maps must be read-only snapshots.</div>
+</dd>
+<dt><span class="memberNameLink"><a href="net/milkbowl/vault2/protection/management/ClaimResponse.html#message--">message()</a></span> - Method in interface net.milkbowl.vault2.protection.management.<a href="net/milkbowl/vault2/protection/management/ClaimResponse.html" title="interface in net.milkbowl.vault2.protection.management">ClaimResponse</a></dt>
+<dd>
+<div class="block">Retrieves provider explanation.</div>
+</dd>
+<dt><span class="memberNameLink"><a href="net/milkbowl/vault2/protection/ProtectionResponse.html#message--">message()</a></span> - Method in class net.milkbowl.vault2.protection.<a href="net/milkbowl/vault2/protection/ProtectionResponse.html" title="class in net.milkbowl.vault2.protection">ProtectionResponse</a></dt>
+<dd>
+<div class="block">Retrieves the explanation.</div>
+</dd>
+<dt><span class="memberNameLink"><a href="net/milkbowl/vault2/protection/claim/Claim.html#metadata--">metadata()</a></span> - Method in interface net.milkbowl.vault2.protection.claim.<a href="net/milkbowl/vault2/protection/claim/Claim.html" title="interface in net.milkbowl.vault2.protection.claim">Claim</a></dt>
+<dd>
+<div class="block">Retrieves metadata; collections and maps must be read-only snapshots.</div>
+</dd>
+<dt><span class="memberNameLink"><a href="net/milkbowl/vault2/protection/claim/ClaimBounds.html#minimum--">minimum()</a></span> - Method in interface net.milkbowl.vault2.protection.claim.<a href="net/milkbowl/vault2/protection/claim/ClaimBounds.html" title="interface in net.milkbowl.vault2.protection.claim">ClaimBounds</a></dt>
+<dd>
+<div class="block">Retrieves a defensive copy of the minimum bounding corner.</div>
+</dd>
 <dt><a href="net/milkbowl/vault2/economy/MultiEconomyResponse.html" title="class in net.milkbowl.vault2.economy"><span class="typeNameLink">MultiEconomyResponse</span></a> - Class in <a href="net/milkbowl/vault2/economy/package-summary.html">net.milkbowl.vault2.economy</a></dt>
 <dd>
 <div class="block">MultiEconomyResponse</div>
@@ -1703,6 +2051,14 @@
 </a>
 <h2 class="title">N</h2>
 <dl>
+<dt><span class="memberNameLink"><a href="net/milkbowl/vault2/protection/claim/Claim.html#name--">name()</a></span> - Method in interface net.milkbowl.vault2.protection.claim.<a href="net/milkbowl/vault2/protection/claim/Claim.html" title="interface in net.milkbowl.vault2.protection.claim">Claim</a></dt>
+<dd>
+<div class="block">Retrieves the name.</div>
+</dd>
+<dt><span class="memberNameLink"><a href="net/milkbowl/vault2/protection/claim/ClaimRole.html#name--">name()</a></span> - Method in interface net.milkbowl.vault2.protection.claim.<a href="net/milkbowl/vault2/protection/claim/ClaimRole.html" title="interface in net.milkbowl.vault2.protection.claim">ClaimRole</a></dt>
+<dd>
+<div class="block">Retrieves the name.</div>
+</dd>
 <dt><a href="net/milkbowl/vault/chat/package-summary.html">net.milkbowl.vault.chat</a> - package net.milkbowl.vault.chat</dt>
 <dd>&nbsp;</dd>
 <dt><a href="net/milkbowl/vault/economy/package-summary.html">net.milkbowl.vault.economy</a> - package net.milkbowl.vault.economy</dt>
@@ -1723,14 +2079,56 @@
 <dd>&nbsp;</dd>
 <dt><a href="net/milkbowl/vault2/permission/package-summary.html">net.milkbowl.vault2.permission</a> - package net.milkbowl.vault2.permission</dt>
 <dd>&nbsp;</dd>
+<dt><a href="net/milkbowl/vault2/protection/package-summary.html">net.milkbowl.vault2.protection</a> - package net.milkbowl.vault2.protection</dt>
+<dd>
+<div class="block">Provides platform-independent protection and land claim APIs.</div>
+</dd>
+<dt><a href="net/milkbowl/vault2/protection/actor/package-summary.html">net.milkbowl.vault2.protection.actor</a> - package net.milkbowl.vault2.protection.actor</dt>
+<dd>
+<div class="block">Provides platform-independent protection and land claim APIs.</div>
+</dd>
+<dt><a href="net/milkbowl/vault2/protection/claim/package-summary.html">net.milkbowl.vault2.protection.claim</a> - package net.milkbowl.vault2.protection.claim</dt>
+<dd>
+<div class="block">Provides platform-independent protection and land claim APIs.</div>
+</dd>
+<dt><a href="net/milkbowl/vault2/protection/context/package-summary.html">net.milkbowl.vault2.protection.context</a> - package net.milkbowl.vault2.protection.context</dt>
+<dd>
+<div class="block">Provides platform-independent protection and land claim APIs.</div>
+</dd>
+<dt><a href="net/milkbowl/vault2/protection/management/package-summary.html">net.milkbowl.vault2.protection.management</a> - package net.milkbowl.vault2.protection.management</dt>
+<dd>
+<div class="block">Provides platform-independent protection and land claim APIs.</div>
+</dd>
 <dt><span class="memberNameLink"><a href="net/milkbowl/vault2/chat/InfoKey.html#node--">node()</a></span> - Method in class net.milkbowl.vault2.chat.<a href="net/milkbowl/vault2/chat/InfoKey.html" title="class in net.milkbowl.vault2.chat">InfoKey</a></dt>
 <dd>&nbsp;</dd>
+</dl>
+<a name="I:O">
+<!--   -->
+</a>
+<h2 class="title">O</h2>
+<dl>
+<dt><span class="memberNameLink"><a href="net/milkbowl/vault2/protection/actor/ProtectionActor.html#of-net.milkbowl.vault2.helper.subject.Subject-">of(Subject)</a></span> - Static method in class net.milkbowl.vault2.protection.actor.<a href="net/milkbowl/vault2/protection/actor/ProtectionActor.html" title="class in net.milkbowl.vault2.protection.actor">ProtectionActor</a></dt>
+<dd>
+<div class="block">Creates an actor from an existing subject.</div>
+</dd>
+<dt><span class="memberNameLink"><a href="net/milkbowl/vault2/protection/context/ProtectionContext.html#of-net.milkbowl.vault2.helper.subject.Subject-net.milkbowl.vault2.helper.Locatable-net.milkbowl.vault2.protection.ProtectionAction-">of(Subject, Locatable, ProtectionAction)</a></span> - Static method in class net.milkbowl.vault2.protection.context.<a href="net/milkbowl/vault2/protection/context/ProtectionContext.html" title="class in net.milkbowl.vault2.protection.context">ProtectionContext</a></dt>
+<dd>
+<div class="block">Creates a simple subject-based request.</div>
+</dd>
+<dt><span class="memberNameLink"><a href="net/milkbowl/vault2/protection/claim/Claim.html#owners--">owners()</a></span> - Method in interface net.milkbowl.vault2.protection.claim.<a href="net/milkbowl/vault2/protection/claim/Claim.html" title="interface in net.milkbowl.vault2.protection.claim">Claim</a></dt>
+<dd>
+<div class="block">Retrieves owners; collections and maps must be read-only snapshots.</div>
+</dd>
 </dl>
 <a name="I:P">
 <!--   -->
 </a>
 <h2 class="title">P</h2>
 <dl>
+<dt><span class="memberNameLink"><a href="net/milkbowl/vault2/protection/claim/Claim.html#parentIdentifier--">parentIdentifier()</a></span> - Method in interface net.milkbowl.vault2.protection.claim.<a href="net/milkbowl/vault2/protection/claim/Claim.html" title="interface in net.milkbowl.vault2.protection.claim">Claim</a></dt>
+<dd>
+<div class="block">Retrieves the parentIdentifier.</div>
+</dd>
 <dt><a href="net/milkbowl/vault/permission/Permission.html" title="class in net.milkbowl.vault.permission"><span class="typeNameLink">Permission</span></a> - Class in <a href="net/milkbowl/vault/permission/package-summary.html">net.milkbowl.vault.permission</a></dt>
 <dd>
 <div class="block"><span class="deprecatedLabel">Deprecated.</span>
@@ -1746,6 +2144,8 @@
 <div class="block">Represents a permission provider to manage permissions, groups, and related operations
  within specific contexts and for specific subjects.</div>
 </dd>
+<dt><span class="memberNameLink"><a href="net/milkbowl/vault2/helper/Locatable.html#pitch--">pitch()</a></span> - Method in class net.milkbowl.vault2.helper.<a href="net/milkbowl/vault2/helper/Locatable.html" title="class in net.milkbowl.vault2.helper">Locatable</a></dt>
+<dd>&nbsp;</dd>
 <dt><span class="memberNameLink"><a href="net/milkbowl/vault2/helper/subject/Subject.html#player-java.util.UUID-java.lang.String-">player(UUID, String)</a></span> - Static method in class net.milkbowl.vault2.helper.subject.<a href="net/milkbowl/vault2/helper/subject/Subject.html" title="class in net.milkbowl.vault2.helper.subject">Subject</a></dt>
 <dd>
 <div class="block">Creates a <code>Subject</code> instance representing a player using the given unique identifier and username.</div>
@@ -1951,6 +2351,10 @@
 <dd>
 <div class="block"><span class="deprecatedLabel">Deprecated.</span></div>
 &nbsp;</dd>
+<dt><span class="memberNameLink"><a href="net/milkbowl/vault2/protection/context/ProtectionContextKeys.html#PLUGIN">PLUGIN</a></span> - Static variable in class net.milkbowl.vault2.protection.context.<a href="net/milkbowl/vault2/protection/context/ProtectionContextKeys.html" title="class in net.milkbowl.vault2.protection.context">ProtectionContextKeys</a></dt>
+<dd>
+<div class="block">Metadata key for plugin.</div>
+</dd>
 <dt><span class="memberNameLink"><a href="net/milkbowl/vault2/permission/PermissionUnlocked.html#primaryGroup-net.milkbowl.vault2.helper.context.Context-net.milkbowl.vault2.helper.subject.Subject-">primaryGroup(Context, Subject)</a></span> - Method in interface net.milkbowl.vault2.permission.<a href="net/milkbowl/vault2/permission/PermissionUnlocked.html" title="interface in net.milkbowl.vault2.permission">PermissionUnlocked</a></dt>
 <dd>
 <div class="block">Retrieves the primary group associated with the specified subject in the given context.</div>
@@ -1958,6 +2362,66 @@
 <dt><span class="memberNameLink"><a href="net/milkbowl/vault2/permission/PermissionUnlocked.html#primaryGroupAsync-net.milkbowl.vault2.helper.context.Context-net.milkbowl.vault2.helper.subject.Subject-">primaryGroupAsync(Context, Subject)</a></span> - Method in interface net.milkbowl.vault2.permission.<a href="net/milkbowl/vault2/permission/PermissionUnlocked.html" title="interface in net.milkbowl.vault2.permission">PermissionUnlocked</a></dt>
 <dd>
 <div class="block">Asynchronously retrieves the primary group associated with the specified subject in the given context.</div>
+</dd>
+<dt><span class="memberNameLink"><a href="net/milkbowl/vault2/protection/claim/Claim.html#priority--">priority()</a></span> - Method in interface net.milkbowl.vault2.protection.claim.<a href="net/milkbowl/vault2/protection/claim/Claim.html" title="interface in net.milkbowl.vault2.protection.claim">Claim</a></dt>
+<dd>
+<div class="block">Retrieves the priority.</div>
+</dd>
+<dt><a href="net/milkbowl/vault2/protection/ProtectionAction.html" title="enum in net.milkbowl.vault2.protection"><span class="typeNameLink">ProtectionAction</span></a> - Enum in <a href="net/milkbowl/vault2/protection/package-summary.html">net.milkbowl.vault2.protection</a></dt>
+<dd>
+<div class="block">Standard protection operations; providers must not infer unsupported permissions.</div>
+</dd>
+<dt><a href="net/milkbowl/vault2/protection/actor/ProtectionActor.html" title="class in net.milkbowl.vault2.protection.actor"><span class="typeNameLink">ProtectionActor</span></a> - Class in <a href="net/milkbowl/vault2/protection/actor/package-summary.html">net.milkbowl.vault2.protection.actor</a></dt>
+<dd>
+<div class="block">Immutable description of an actor.</div>
+</dd>
+<dt><span class="memberNameLink"><a href="net/milkbowl/vault2/protection/actor/ProtectionActor.html#ProtectionActor-net.milkbowl.vault2.protection.actor.ProtectionActorType-net.milkbowl.vault2.helper.subject.Subject-java.util.UUID-net.milkbowl.vault2.helper.Locatable-java.lang.String-">ProtectionActor(ProtectionActorType, Subject, UUID, Locatable, String)</a></span> - Constructor for class net.milkbowl.vault2.protection.actor.<a href="net/milkbowl/vault2/protection/actor/ProtectionActor.html" title="class in net.milkbowl.vault2.protection.actor">ProtectionActor</a></dt>
+<dd>
+<div class="block">Creates an actor.</div>
+</dd>
+<dt><a href="net/milkbowl/vault2/protection/actor/ProtectionActorType.html" title="enum in net.milkbowl.vault2.protection.actor"><span class="typeNameLink">ProtectionActorType</span></a> - Enum in <a href="net/milkbowl/vault2/protection/actor/package-summary.html">net.milkbowl.vault2.protection.actor</a></dt>
+<dd>
+<div class="block">Kind of actor initiating or receiving an action.</div>
+</dd>
+<dt><a href="net/milkbowl/vault2/protection/ProtectionCapability.html" title="enum in net.milkbowl.vault2.protection"><span class="typeNameLink">ProtectionCapability</span></a> - Enum in <a href="net/milkbowl/vault2/protection/package-summary.html">net.milkbowl.vault2.protection</a></dt>
+<dd>
+<div class="block">Optional protection provider features.</div>
+</dd>
+<dt><a href="net/milkbowl/vault2/protection/context/ProtectionContext.html" title="class in net.milkbowl.vault2.protection.context"><span class="typeNameLink">ProtectionContext</span></a> - Class in <a href="net/milkbowl/vault2/protection/context/package-summary.html">net.milkbowl.vault2.protection.context</a></dt>
+<dd>
+<div class="block">Immutable protection request.</div>
+</dd>
+<dt><span class="memberNameLink"><a href="net/milkbowl/vault2/protection/context/ProtectionContext.html#ProtectionContext-net.milkbowl.vault2.protection.ProtectionAction-net.milkbowl.vault2.protection.actor.ProtectionActor-net.milkbowl.vault2.helper.Locatable-net.milkbowl.vault2.helper.Locatable-net.milkbowl.vault2.protection.actor.ProtectionActor-java.util.Collection-net.milkbowl.vault2.helper.context.Context-">ProtectionContext(ProtectionAction, ProtectionActor, Locatable, Locatable, ProtectionActor, Collection&lt;Locatable&gt;, Context)</a></span> - Constructor for class net.milkbowl.vault2.protection.context.<a href="net/milkbowl/vault2/protection/context/ProtectionContext.html" title="class in net.milkbowl.vault2.protection.context">ProtectionContext</a></dt>
+<dd>
+<div class="block">Creates a request with defensive copies.</div>
+</dd>
+<dt><a href="net/milkbowl/vault2/protection/context/ProtectionContextKeys.html" title="class in net.milkbowl.vault2.protection.context"><span class="typeNameLink">ProtectionContextKeys</span></a> - Class in <a href="net/milkbowl/vault2/protection/context/package-summary.html">net.milkbowl.vault2.protection.context</a></dt>
+<dd>
+<div class="block">Standard supplemental string metadata keys; never substitutes for typed request fields.</div>
+</dd>
+<dt><a href="net/milkbowl/vault2/protection/ProtectionResponse.html" title="class in net.milkbowl.vault2.protection"><span class="typeNameLink">ProtectionResponse</span></a> - Class in <a href="net/milkbowl/vault2/protection/package-summary.html">net.milkbowl.vault2.protection</a></dt>
+<dd>
+<div class="block">Immutable result of evaluating a protection request.</div>
+</dd>
+<dt><span class="memberNameLink"><a href="net/milkbowl/vault2/protection/ProtectionResponse.html#ProtectionResponse-net.milkbowl.vault2.helper.TriState-net.milkbowl.vault2.protection.ProtectionStatus-java.lang.String-java.lang.String-">ProtectionResponse(TriState, ProtectionStatus, String, String)</a></span> - Constructor for class net.milkbowl.vault2.protection.<a href="net/milkbowl/vault2/protection/ProtectionResponse.html" title="class in net.milkbowl.vault2.protection">ProtectionResponse</a></dt>
+<dd>
+<div class="block">Creates a response.</div>
+</dd>
+<dt><a href="net/milkbowl/vault2/protection/ProtectionStatus.html" title="enum in net.milkbowl.vault2.protection"><span class="typeNameLink">ProtectionStatus</span></a> - Enum in <a href="net/milkbowl/vault2/protection/package-summary.html">net.milkbowl.vault2.protection</a></dt>
+<dd>
+<div class="block">Execution status independent of the protection decision.</div>
+</dd>
+<dt><a href="net/milkbowl/vault2/protection/ProtectionUnlocked.html" title="interface in net.milkbowl.vault2.protection"><span class="typeNameLink">ProtectionUnlocked</span></a> - Interface in <a href="net/milkbowl/vault2/protection/package-summary.html">net.milkbowl.vault2.protection</a></dt>
+<dd>
+<div class="block">Provider contract for non-mutating protection evaluation.</div>
+</dd>
+<dt><span class="memberNameLink"><a href="net/milkbowl/vault2/protection/claim/Claim.html#provider--">provider()</a></span> - Method in interface net.milkbowl.vault2.protection.claim.<a href="net/milkbowl/vault2/protection/claim/Claim.html" title="interface in net.milkbowl.vault2.protection.claim">Claim</a></dt>
+<dd>
+<div class="block">Retrieves the provider.</div>
+</dd>
+<dt><span class="memberNameLink"><a href="net/milkbowl/vault2/protection/ProtectionResponse.html#provider--">provider()</a></span> - Method in class net.milkbowl.vault2.protection.<a href="net/milkbowl/vault2/protection/ProtectionResponse.html" title="class in net.milkbowl.vault2.protection">ProtectionResponse</a></dt>
+<dd>
+<div class="block">Retrieves provider identity.</div>
 </dd>
 </dl>
 <a name="I:R">
@@ -1985,6 +2449,14 @@
 <dd>
 <div class="block">Removes the specified group from the given subject within the provided context.</div>
 </dd>
+<dt><span class="memberNameLink"><a href="net/milkbowl/vault2/protection/management/ClaimManagement.html#removeMember-net.milkbowl.vault2.helper.subject.Subject-java.lang.String-net.milkbowl.vault2.helper.subject.Subject-">removeMember(Subject, String, Subject)</a></span> - Method in interface net.milkbowl.vault2.protection.management.<a href="net/milkbowl/vault2/protection/management/ClaimManagement.html" title="interface in net.milkbowl.vault2.protection.management">ClaimManagement</a></dt>
+<dd>
+<div class="block">Removes a member.</div>
+</dd>
+<dt><span class="memberNameLink"><a href="net/milkbowl/vault2/protection/management/ClaimManagement.html#rename-net.milkbowl.vault2.helper.subject.Subject-java.lang.String-java.lang.String-">rename(Subject, String, String)</a></span> - Method in interface net.milkbowl.vault2.protection.management.<a href="net/milkbowl/vault2/protection/management/ClaimManagement.html" title="interface in net.milkbowl.vault2.protection.management">ClaimManagement</a></dt>
+<dd>
+<div class="block">Renames a claim.</div>
+</dd>
 <dt><span class="memberNameLink"><a href="net/milkbowl/vault2/economy/AsyncEconomy.html#renameAccount-java.lang.String-java.util.UUID-java.lang.String-">renameAccount(String, UUID, String)</a></span> - Method in interface net.milkbowl.vault2.economy.<a href="net/milkbowl/vault2/economy/AsyncEconomy.html" title="interface in net.milkbowl.vault2.economy">AsyncEconomy</a></dt>
 <dd>
 <div class="block">Renames an account asynchronously based on the provided plugin name, account ID, and new name.</div>
@@ -2005,6 +2477,14 @@
 <dt><span class="memberNameLink"><a href="net/milkbowl/vault2/economy/EconomyFutures.html#renameAccount-net.milkbowl.vault2.economy.Economy-java.lang.String-java.util.UUID-java.lang.String-">renameAccount(Economy, String, UUID, String)</a></span> - Static method in class net.milkbowl.vault2.economy.<a href="net/milkbowl/vault2/economy/EconomyFutures.html" title="class in net.milkbowl.vault2.economy">EconomyFutures</a></dt>
 <dd>
 <div class="block">Renames an existing account in the specified economy system.</div>
+</dd>
+<dt><span class="memberNameLink"><a href="net/milkbowl/vault2/protection/management/ClaimManagement.html#resize-net.milkbowl.vault2.helper.subject.Subject-java.lang.String-net.milkbowl.vault2.protection.claim.ClaimBounds-">resize(Subject, String, ClaimBounds)</a></span> - Method in interface net.milkbowl.vault2.protection.management.<a href="net/milkbowl/vault2/protection/management/ClaimManagement.html" title="interface in net.milkbowl.vault2.protection.management">ClaimManagement</a></dt>
+<dd>
+<div class="block">Resizes a claim.</div>
+</dd>
+<dt><span class="memberNameLink"><a href="net/milkbowl/vault2/protection/claim/ClaimMember.html#roles--">roles()</a></span> - Method in interface net.milkbowl.vault2.protection.claim.<a href="net/milkbowl/vault2/protection/claim/ClaimMember.html" title="interface in net.milkbowl.vault2.protection.claim">ClaimMember</a></dt>
+<dd>
+<div class="block">Retrieves roles; collections and maps must be read-only snapshots.</div>
 </dd>
 </dl>
 <a name="I:S">
@@ -2137,6 +2617,8 @@
 <dd>
 <div class="block">Asynchronously sets the specified permission to a given tri-state value for a subject within a context.</div>
 </dd>
+<dt><span class="memberNameLink"><a href="net/milkbowl/vault2/helper/Locatable.html#setPitch-float-">setPitch(float)</a></span> - Method in class net.milkbowl.vault2.helper.<a href="net/milkbowl/vault2/helper/Locatable.html" title="class in net.milkbowl.vault2.helper">Locatable</a></dt>
+<dd>&nbsp;</dd>
 <dt><span class="memberNameLink"><a href="net/milkbowl/vault/chat/Chat.html#setPlayerInfoBoolean-java.lang.String-org.bukkit.OfflinePlayer-java.lang.String-boolean-">setPlayerInfoBoolean(String, OfflinePlayer, String, boolean)</a></span> - Method in class net.milkbowl.vault.chat.<a href="net/milkbowl/vault/chat/Chat.html" title="class in net.milkbowl.vault.chat">Chat</a></dt>
 <dd>
 <div class="block"><span class="deprecatedLabel">Deprecated.</span></div>
@@ -2311,6 +2793,32 @@
 <dd>
 <div class="block">Asynchronously sets a transient permission for the specified subject in the given context.</div>
 </dd>
+<dt><span class="memberNameLink"><a href="net/milkbowl/vault2/helper/Locatable.html#setWorld-java.lang.String-">setWorld(String)</a></span> - Method in class net.milkbowl.vault2.helper.<a href="net/milkbowl/vault2/helper/Locatable.html" title="class in net.milkbowl.vault2.helper">Locatable</a></dt>
+<dd>&nbsp;</dd>
+<dt><span class="memberNameLink"><a href="net/milkbowl/vault2/helper/Locatable.html#setX-double-">setX(double)</a></span> - Method in class net.milkbowl.vault2.helper.<a href="net/milkbowl/vault2/helper/Locatable.html" title="class in net.milkbowl.vault2.helper">Locatable</a></dt>
+<dd>&nbsp;</dd>
+<dt><span class="memberNameLink"><a href="net/milkbowl/vault2/helper/Locatable.html#setY-double-">setY(double)</a></span> - Method in class net.milkbowl.vault2.helper.<a href="net/milkbowl/vault2/helper/Locatable.html" title="class in net.milkbowl.vault2.helper">Locatable</a></dt>
+<dd>&nbsp;</dd>
+<dt><span class="memberNameLink"><a href="net/milkbowl/vault2/helper/Locatable.html#setYaw-float-">setYaw(float)</a></span> - Method in class net.milkbowl.vault2.helper.<a href="net/milkbowl/vault2/helper/Locatable.html" title="class in net.milkbowl.vault2.helper">Locatable</a></dt>
+<dd>&nbsp;</dd>
+<dt><span class="memberNameLink"><a href="net/milkbowl/vault2/helper/Locatable.html#setZ-double-">setZ(double)</a></span> - Method in class net.milkbowl.vault2.helper.<a href="net/milkbowl/vault2/helper/Locatable.html" title="class in net.milkbowl.vault2.helper">Locatable</a></dt>
+<dd>&nbsp;</dd>
+<dt><span class="memberNameLink"><a href="net/milkbowl/vault2/protection/context/ProtectionContext.html#source--">source()</a></span> - Method in class net.milkbowl.vault2.protection.context.<a href="net/milkbowl/vault2/protection/context/ProtectionContext.html" title="class in net.milkbowl.vault2.protection.context">ProtectionContext</a></dt>
+<dd>
+<div class="block">Retrieves the source.</div>
+</dd>
+<dt><span class="memberNameLink"><a href="net/milkbowl/vault2/protection/actor/ProtectionActor.html#sourceType--">sourceType()</a></span> - Method in class net.milkbowl.vault2.protection.actor.<a href="net/milkbowl/vault2/protection/actor/ProtectionActor.html" title="class in net.milkbowl.vault2.protection.actor">ProtectionActor</a></dt>
+<dd>
+<div class="block">Retrieves the sourceType.</div>
+</dd>
+<dt><span class="memberNameLink"><a href="net/milkbowl/vault2/protection/management/ClaimResponse.html#status--">status()</a></span> - Method in interface net.milkbowl.vault2.protection.management.<a href="net/milkbowl/vault2/protection/management/ClaimResponse.html" title="interface in net.milkbowl.vault2.protection.management">ClaimResponse</a></dt>
+<dd>
+<div class="block">Retrieves mutation status.</div>
+</dd>
+<dt><span class="memberNameLink"><a href="net/milkbowl/vault2/protection/ProtectionResponse.html#status--">status()</a></span> - Method in class net.milkbowl.vault2.protection.<a href="net/milkbowl/vault2/protection/ProtectionResponse.html" title="class in net.milkbowl.vault2.protection">ProtectionResponse</a></dt>
+<dd>
+<div class="block">Retrieves execution status.</div>
+</dd>
 <dt><span class="memberNameLink"><a href="net/milkbowl/vault2/chat/InfoKey.html#stringKey-java.lang.String-">stringKey(String)</a></span> - Static method in class net.milkbowl.vault2.chat.<a href="net/milkbowl/vault2/chat/InfoKey.html" title="class in net.milkbowl.vault2.chat">InfoKey</a></dt>
 <dd>&nbsp;</dd>
 <dt><a href="net/milkbowl/vault2/helper/subject/Subject.html" title="class in net.milkbowl.vault2.helper.subject"><span class="typeNameLink">Subject</span></a> - Class in <a href="net/milkbowl/vault2/helper/subject/package-summary.html">net.milkbowl.vault2.helper.subject</a></dt>
@@ -2318,13 +2826,45 @@
 <div class="block">Represents a subject with a unique identifier, a name, and a flag indicating
  whether the subject is a player.</div>
 </dd>
+<dt><span class="memberNameLink"><a href="net/milkbowl/vault2/protection/actor/ProtectionActor.html#subject--">subject()</a></span> - Method in class net.milkbowl.vault2.protection.actor.<a href="net/milkbowl/vault2/protection/actor/ProtectionActor.html" title="class in net.milkbowl.vault2.protection.actor">ProtectionActor</a></dt>
+<dd>
+<div class="block">Retrieves the subject.</div>
+</dd>
+<dt><span class="memberNameLink"><a href="net/milkbowl/vault2/protection/claim/ClaimMember.html#subject--">subject()</a></span> - Method in interface net.milkbowl.vault2.protection.claim.<a href="net/milkbowl/vault2/protection/claim/ClaimMember.html" title="interface in net.milkbowl.vault2.protection.claim">ClaimMember</a></dt>
+<dd>
+<div class="block">Retrieves the subject.</div>
+</dd>
 <dt><a href="net/milkbowl/vault2/helper/subject/SubjectType.html" title="enum in net.milkbowl.vault2.helper.subject"><span class="typeNameLink">SubjectType</span></a> - Enum in <a href="net/milkbowl/vault2/helper/subject/package-summary.html">net.milkbowl.vault2.helper.subject</a></dt>
 <dd>
 <div class="block">Represents the type of a subject, which can either be a player or a group.</div>
 </dd>
+<dt><span class="memberNameLink"><a href="net/milkbowl/vault2/protection/ProtectionResponse.html#successful--">successful()</a></span> - Method in class net.milkbowl.vault2.protection.<a href="net/milkbowl/vault2/protection/ProtectionResponse.html" title="class in net.milkbowl.vault2.protection">ProtectionResponse</a></dt>
+<dd>
+<div class="block">Checks whether evaluation completed.</div>
+</dd>
+<dt><span class="memberNameLink"><a href="net/milkbowl/vault2/protection/ProtectionUnlocked.html#supportedActions--">supportedActions()</a></span> - Method in interface net.milkbowl.vault2.protection.<a href="net/milkbowl/vault2/protection/ProtectionUnlocked.html" title="interface in net.milkbowl.vault2.protection">ProtectionUnlocked</a></dt>
+<dd>
+<div class="block">Lists supported actions; support may still depend on request context.</div>
+</dd>
+<dt><span class="memberNameLink"><a href="net/milkbowl/vault2/protection/management/ClaimManagement.html#supportedOperations--">supportedOperations()</a></span> - Method in interface net.milkbowl.vault2.protection.management.<a href="net/milkbowl/vault2/protection/management/ClaimManagement.html" title="interface in net.milkbowl.vault2.protection.management">ClaimManagement</a></dt>
+<dd>
+<div class="block">Lists supported mutations.</div>
+</dd>
+<dt><span class="memberNameLink"><a href="net/milkbowl/vault2/protection/ClaimUnlocked.html#supports-net.milkbowl.vault2.protection.claim.ClaimCapability-">supports(ClaimCapability)</a></span> - Method in interface net.milkbowl.vault2.protection.<a href="net/milkbowl/vault2/protection/ClaimUnlocked.html" title="interface in net.milkbowl.vault2.protection">ClaimUnlocked</a></dt>
+<dd>
+<div class="block">Checks capability support.</div>
+</dd>
+<dt><span class="memberNameLink"><a href="net/milkbowl/vault2/protection/ProtectionUnlocked.html#supports-net.milkbowl.vault2.protection.ProtectionAction-">supports(ProtectionAction)</a></span> - Method in interface net.milkbowl.vault2.protection.<a href="net/milkbowl/vault2/protection/ProtectionUnlocked.html" title="interface in net.milkbowl.vault2.protection">ProtectionUnlocked</a></dt>
+<dd>
+<div class="block">Checks action support.</div>
+</dd>
 <dt><span class="memberNameLink"><a href="net/milkbowl/vault2/economy/Economy.html#supportsAsync--">supportsAsync()</a></span> - Method in interface net.milkbowl.vault2.economy.<a href="net/milkbowl/vault2/economy/Economy.html" title="interface in net.milkbowl.vault2.economy">Economy</a></dt>
 <dd>
 <div class="block">Indicates whether asynchronous operations are supported.</div>
+</dd>
+<dt><span class="memberNameLink"><a href="net/milkbowl/vault2/protection/ProtectionUnlocked.html#supportsClaim--">supportsClaim()</a></span> - Method in interface net.milkbowl.vault2.protection.<a href="net/milkbowl/vault2/protection/ProtectionUnlocked.html" title="interface in net.milkbowl.vault2.protection">ProtectionUnlocked</a></dt>
+<dd>
+<div class="block">Checks claim discovery availability.</div>
 </dd>
 </dl>
 <a name="I:T">
@@ -2332,6 +2872,10 @@
 </a>
 <h2 class="title">T</h2>
 <dl>
+<dt><span class="memberNameLink"><a href="net/milkbowl/vault2/protection/context/ProtectionContext.html#target--">target()</a></span> - Method in class net.milkbowl.vault2.protection.context.<a href="net/milkbowl/vault2/protection/context/ProtectionContext.html" title="class in net.milkbowl.vault2.protection.context">ProtectionContext</a></dt>
+<dd>
+<div class="block">Retrieves the target.</div>
+</dd>
 <dt><span class="memberNameLink"><a href="net/milkbowl/vault/economy/EconomyResponse.html#transactionSuccess--">transactionSuccess()</a></span> - Method in class net.milkbowl.vault.economy.<a href="net/milkbowl/vault/economy/EconomyResponse.html" title="class in net.milkbowl.vault.economy">EconomyResponse</a></dt>
 <dd>
 <div class="block"><span class="deprecatedLabel">Deprecated.</span></div>
@@ -2377,6 +2921,10 @@
 <dd>
 <div class="block">Asynchronously transfers a specified amount of currency from one account to another within a specific world.</div>
 </dd>
+<dt><span class="memberNameLink"><a href="net/milkbowl/vault2/protection/management/ClaimManagement.html#transfer-net.milkbowl.vault2.helper.subject.Subject-java.lang.String-net.milkbowl.vault2.helper.subject.Subject-">transfer(Subject, String, Subject)</a></span> - Method in interface net.milkbowl.vault2.protection.management.<a href="net/milkbowl/vault2/protection/management/ClaimManagement.html" title="interface in net.milkbowl.vault2.protection.management">ClaimManagement</a></dt>
+<dd>
+<div class="block">Transfers ownership.</div>
+</dd>
 <dt><a href="net/milkbowl/vault2/helper/TriState.html" title="enum in net.milkbowl.vault2.helper"><span class="typeNameLink">TriState</span></a> - Enum in <a href="net/milkbowl/vault2/helper/package-summary.html">net.milkbowl.vault2.helper</a></dt>
 <dd>
 <div class="block">Represents a tri-state value that can be TRUE, FALSE, or UNDEFINED.</div>
@@ -2398,6 +2946,18 @@
 <dd>&nbsp;</dd>
 <dt><span class="memberNameLink"><a href="net/milkbowl/vault2/helper/subject/Subject.html#type--">type()</a></span> - Method in class net.milkbowl.vault2.helper.subject.<a href="net/milkbowl/vault2/helper/subject/Subject.html" title="class in net.milkbowl.vault2.helper.subject">Subject</a></dt>
 <dd>&nbsp;</dd>
+<dt><span class="memberNameLink"><a href="net/milkbowl/vault2/protection/actor/ProtectionActor.html#type--">type()</a></span> - Method in class net.milkbowl.vault2.protection.actor.<a href="net/milkbowl/vault2/protection/actor/ProtectionActor.html" title="class in net.milkbowl.vault2.protection.actor">ProtectionActor</a></dt>
+<dd>
+<div class="block">Retrieves the type.</div>
+</dd>
+<dt><span class="memberNameLink"><a href="net/milkbowl/vault2/protection/claim/Claim.html#type--">type()</a></span> - Method in interface net.milkbowl.vault2.protection.claim.<a href="net/milkbowl/vault2/protection/claim/Claim.html" title="interface in net.milkbowl.vault2.protection.claim">Claim</a></dt>
+<dd>
+<div class="block">Retrieves the type.</div>
+</dd>
+<dt><span class="memberNameLink"><a href="net/milkbowl/vault2/protection/claim/ClaimRole.html#type--">type()</a></span> - Method in interface net.milkbowl.vault2.protection.claim.<a href="net/milkbowl/vault2/protection/claim/ClaimRole.html" title="interface in net.milkbowl.vault2.protection.claim">ClaimRole</a></dt>
+<dd>
+<div class="block">Retrieves the type.</div>
+</dd>
 </dl>
 <a name="I:U">
 <!--   -->
@@ -2415,6 +2975,10 @@
 <dt><span class="memberNameLink"><a href="net/milkbowl/vault2/economy/EconomyFutures.html#updateAccountPermission-net.milkbowl.vault2.economy.Economy-java.lang.String-java.util.UUID-java.util.UUID-net.milkbowl.vault2.economy.AccountPermission-boolean-">updateAccountPermission(Economy, String, UUID, UUID, AccountPermission, boolean)</a></span> - Static method in class net.milkbowl.vault2.economy.<a href="net/milkbowl/vault2/economy/EconomyFutures.html" title="class in net.milkbowl.vault2.economy">EconomyFutures</a></dt>
 <dd>
 <div class="block">Updates the permission of a specific account in the economy system.</div>
+</dd>
+<dt><span class="memberNameLink"><a href="net/milkbowl/vault2/helper/subject/Subject.html#uuid--">uuid()</a></span> - Method in class net.milkbowl.vault2.helper.subject.<a href="net/milkbowl/vault2/helper/subject/Subject.html" title="class in net.milkbowl.vault2.helper.subject">Subject</a></dt>
+<dd>
+<div class="block">Attempts to parse the subject identifier.</div>
 </dd>
 </dl>
 <a name="I:V">
@@ -2449,6 +3013,42 @@
 <dd>
 <div class="block">Returns the enum constant of this type with the specified name.</div>
 </dd>
+<dt><span class="memberNameLink"><a href="net/milkbowl/vault2/protection/actor/ProtectionActorType.html#valueOf-java.lang.String-">valueOf(String)</a></span> - Static method in enum net.milkbowl.vault2.protection.actor.<a href="net/milkbowl/vault2/protection/actor/ProtectionActorType.html" title="enum in net.milkbowl.vault2.protection.actor">ProtectionActorType</a></dt>
+<dd>
+<div class="block">Returns the enum constant of this type with the specified name.</div>
+</dd>
+<dt><span class="memberNameLink"><a href="net/milkbowl/vault2/protection/claim/ClaimCapability.html#valueOf-java.lang.String-">valueOf(String)</a></span> - Static method in enum net.milkbowl.vault2.protection.claim.<a href="net/milkbowl/vault2/protection/claim/ClaimCapability.html" title="enum in net.milkbowl.vault2.protection.claim">ClaimCapability</a></dt>
+<dd>
+<div class="block">Returns the enum constant of this type with the specified name.</div>
+</dd>
+<dt><span class="memberNameLink"><a href="net/milkbowl/vault2/protection/claim/ClaimRoleType.html#valueOf-java.lang.String-">valueOf(String)</a></span> - Static method in enum net.milkbowl.vault2.protection.claim.<a href="net/milkbowl/vault2/protection/claim/ClaimRoleType.html" title="enum in net.milkbowl.vault2.protection.claim">ClaimRoleType</a></dt>
+<dd>
+<div class="block">Returns the enum constant of this type with the specified name.</div>
+</dd>
+<dt><span class="memberNameLink"><a href="net/milkbowl/vault2/protection/claim/ClaimType.html#valueOf-java.lang.String-">valueOf(String)</a></span> - Static method in enum net.milkbowl.vault2.protection.claim.<a href="net/milkbowl/vault2/protection/claim/ClaimType.html" title="enum in net.milkbowl.vault2.protection.claim">ClaimType</a></dt>
+<dd>
+<div class="block">Returns the enum constant of this type with the specified name.</div>
+</dd>
+<dt><span class="memberNameLink"><a href="net/milkbowl/vault2/protection/management/ClaimOperation.html#valueOf-java.lang.String-">valueOf(String)</a></span> - Static method in enum net.milkbowl.vault2.protection.management.<a href="net/milkbowl/vault2/protection/management/ClaimOperation.html" title="enum in net.milkbowl.vault2.protection.management">ClaimOperation</a></dt>
+<dd>
+<div class="block">Returns the enum constant of this type with the specified name.</div>
+</dd>
+<dt><span class="memberNameLink"><a href="net/milkbowl/vault2/protection/management/ClaimStatus.html#valueOf-java.lang.String-">valueOf(String)</a></span> - Static method in enum net.milkbowl.vault2.protection.management.<a href="net/milkbowl/vault2/protection/management/ClaimStatus.html" title="enum in net.milkbowl.vault2.protection.management">ClaimStatus</a></dt>
+<dd>
+<div class="block">Returns the enum constant of this type with the specified name.</div>
+</dd>
+<dt><span class="memberNameLink"><a href="net/milkbowl/vault2/protection/ProtectionAction.html#valueOf-java.lang.String-">valueOf(String)</a></span> - Static method in enum net.milkbowl.vault2.protection.<a href="net/milkbowl/vault2/protection/ProtectionAction.html" title="enum in net.milkbowl.vault2.protection">ProtectionAction</a></dt>
+<dd>
+<div class="block">Returns the enum constant of this type with the specified name.</div>
+</dd>
+<dt><span class="memberNameLink"><a href="net/milkbowl/vault2/protection/ProtectionCapability.html#valueOf-java.lang.String-">valueOf(String)</a></span> - Static method in enum net.milkbowl.vault2.protection.<a href="net/milkbowl/vault2/protection/ProtectionCapability.html" title="enum in net.milkbowl.vault2.protection">ProtectionCapability</a></dt>
+<dd>
+<div class="block">Returns the enum constant of this type with the specified name.</div>
+</dd>
+<dt><span class="memberNameLink"><a href="net/milkbowl/vault2/protection/ProtectionStatus.html#valueOf-java.lang.String-">valueOf(String)</a></span> - Static method in enum net.milkbowl.vault2.protection.<a href="net/milkbowl/vault2/protection/ProtectionStatus.html" title="enum in net.milkbowl.vault2.protection">ProtectionStatus</a></dt>
+<dd>
+<div class="block">Returns the enum constant of this type with the specified name.</div>
+</dd>
 <dt><span class="memberNameLink"><a href="net/milkbowl/vault2/helper/context/Context.html#valueOrNull-java.lang.String-">valueOrNull(String)</a></span> - Method in class net.milkbowl.vault2.helper.context.<a href="net/milkbowl/vault2/helper/context/Context.html" title="class in net.milkbowl.vault2.helper.context">Context</a></dt>
 <dd>&nbsp;</dd>
 <dt><span class="memberNameLink"><a href="net/milkbowl/vault/economy/EconomyResponse.ResponseType.html#values--">values()</a></span> - Static method in enum net.milkbowl.vault.economy.<a href="net/milkbowl/vault/economy/EconomyResponse.ResponseType.html" title="enum in net.milkbowl.vault.economy">EconomyResponse.ResponseType</a></dt>
@@ -2478,6 +3078,51 @@ the order they are declared.</div>
 the order they are declared.</div>
 </dd>
 <dt><span class="memberNameLink"><a href="net/milkbowl/vault2/helper/TriState.html#values--">values()</a></span> - Static method in enum net.milkbowl.vault2.helper.<a href="net/milkbowl/vault2/helper/TriState.html" title="enum in net.milkbowl.vault2.helper">TriState</a></dt>
+<dd>
+<div class="block">Returns an array containing the constants of this enum type, in
+the order they are declared.</div>
+</dd>
+<dt><span class="memberNameLink"><a href="net/milkbowl/vault2/protection/actor/ProtectionActorType.html#values--">values()</a></span> - Static method in enum net.milkbowl.vault2.protection.actor.<a href="net/milkbowl/vault2/protection/actor/ProtectionActorType.html" title="enum in net.milkbowl.vault2.protection.actor">ProtectionActorType</a></dt>
+<dd>
+<div class="block">Returns an array containing the constants of this enum type, in
+the order they are declared.</div>
+</dd>
+<dt><span class="memberNameLink"><a href="net/milkbowl/vault2/protection/claim/ClaimCapability.html#values--">values()</a></span> - Static method in enum net.milkbowl.vault2.protection.claim.<a href="net/milkbowl/vault2/protection/claim/ClaimCapability.html" title="enum in net.milkbowl.vault2.protection.claim">ClaimCapability</a></dt>
+<dd>
+<div class="block">Returns an array containing the constants of this enum type, in
+the order they are declared.</div>
+</dd>
+<dt><span class="memberNameLink"><a href="net/milkbowl/vault2/protection/claim/ClaimRoleType.html#values--">values()</a></span> - Static method in enum net.milkbowl.vault2.protection.claim.<a href="net/milkbowl/vault2/protection/claim/ClaimRoleType.html" title="enum in net.milkbowl.vault2.protection.claim">ClaimRoleType</a></dt>
+<dd>
+<div class="block">Returns an array containing the constants of this enum type, in
+the order they are declared.</div>
+</dd>
+<dt><span class="memberNameLink"><a href="net/milkbowl/vault2/protection/claim/ClaimType.html#values--">values()</a></span> - Static method in enum net.milkbowl.vault2.protection.claim.<a href="net/milkbowl/vault2/protection/claim/ClaimType.html" title="enum in net.milkbowl.vault2.protection.claim">ClaimType</a></dt>
+<dd>
+<div class="block">Returns an array containing the constants of this enum type, in
+the order they are declared.</div>
+</dd>
+<dt><span class="memberNameLink"><a href="net/milkbowl/vault2/protection/management/ClaimOperation.html#values--">values()</a></span> - Static method in enum net.milkbowl.vault2.protection.management.<a href="net/milkbowl/vault2/protection/management/ClaimOperation.html" title="enum in net.milkbowl.vault2.protection.management">ClaimOperation</a></dt>
+<dd>
+<div class="block">Returns an array containing the constants of this enum type, in
+the order they are declared.</div>
+</dd>
+<dt><span class="memberNameLink"><a href="net/milkbowl/vault2/protection/management/ClaimStatus.html#values--">values()</a></span> - Static method in enum net.milkbowl.vault2.protection.management.<a href="net/milkbowl/vault2/protection/management/ClaimStatus.html" title="enum in net.milkbowl.vault2.protection.management">ClaimStatus</a></dt>
+<dd>
+<div class="block">Returns an array containing the constants of this enum type, in
+the order they are declared.</div>
+</dd>
+<dt><span class="memberNameLink"><a href="net/milkbowl/vault2/protection/ProtectionAction.html#values--">values()</a></span> - Static method in enum net.milkbowl.vault2.protection.<a href="net/milkbowl/vault2/protection/ProtectionAction.html" title="enum in net.milkbowl.vault2.protection">ProtectionAction</a></dt>
+<dd>
+<div class="block">Returns an array containing the constants of this enum type, in
+the order they are declared.</div>
+</dd>
+<dt><span class="memberNameLink"><a href="net/milkbowl/vault2/protection/ProtectionCapability.html#values--">values()</a></span> - Static method in enum net.milkbowl.vault2.protection.<a href="net/milkbowl/vault2/protection/ProtectionCapability.html" title="enum in net.milkbowl.vault2.protection">ProtectionCapability</a></dt>
+<dd>
+<div class="block">Returns an array containing the constants of this enum type, in
+the order they are declared.</div>
+</dd>
+<dt><span class="memberNameLink"><a href="net/milkbowl/vault2/protection/ProtectionStatus.html#values--">values()</a></span> - Static method in enum net.milkbowl.vault2.protection.<a href="net/milkbowl/vault2/protection/ProtectionStatus.html" title="enum in net.milkbowl.vault2.protection">ProtectionStatus</a></dt>
 <dd>
 <div class="block">Returns an array containing the constants of this enum type, in
 the order they are declared.</div>
@@ -2555,10 +3200,46 @@ the order they are declared.</div>
 <dd>&nbsp;</dd>
 <dt><span class="memberNameLink"><a href="net/milkbowl/vault2/helper/context/ContextKeys.html#WORLD">WORLD</a></span> - Static variable in class net.milkbowl.vault2.helper.context.<a href="net/milkbowl/vault2/helper/context/ContextKeys.html" title="class in net.milkbowl.vault2.helper.context">ContextKeys</a></dt>
 <dd>&nbsp;</dd>
+<dt><span class="memberNameLink"><a href="net/milkbowl/vault2/helper/Locatable.html#world--">world()</a></span> - Method in class net.milkbowl.vault2.helper.<a href="net/milkbowl/vault2/helper/Locatable.html" title="class in net.milkbowl.vault2.helper">Locatable</a></dt>
+<dd>&nbsp;</dd>
+<dt><span class="memberNameLink"><a href="net/milkbowl/vault2/protection/claim/Claim.html#world--">world()</a></span> - Method in interface net.milkbowl.vault2.protection.claim.<a href="net/milkbowl/vault2/protection/claim/Claim.html" title="interface in net.milkbowl.vault2.protection.claim">Claim</a></dt>
+<dd>
+<div class="block">Retrieves the world.</div>
+</dd>
+<dt><span class="memberNameLink"><a href="net/milkbowl/vault2/protection/claim/ClaimBounds.html#world--">world()</a></span> - Method in interface net.milkbowl.vault2.protection.claim.<a href="net/milkbowl/vault2/protection/claim/ClaimBounds.html" title="interface in net.milkbowl.vault2.protection.claim">ClaimBounds</a></dt>
+<dd>
+<div class="block">Retrieves the world.</div>
+</dd>
 <dt><span class="memberNameLink"><a href="net/milkbowl/vault2/helper/context/Context.html#worldOrNull--">worldOrNull()</a></span> - Method in class net.milkbowl.vault2.helper.context.<a href="net/milkbowl/vault2/helper/context/Context.html" title="class in net.milkbowl.vault2.helper.context">Context</a></dt>
 <dd>&nbsp;</dd>
 </dl>
-<a href="#I:A">A</a>&nbsp;<a href="#I:B">B</a>&nbsp;<a href="#I:C">C</a>&nbsp;<a href="#I:D">D</a>&nbsp;<a href="#I:E">E</a>&nbsp;<a href="#I:F">F</a>&nbsp;<a href="#I:G">G</a>&nbsp;<a href="#I:H">H</a>&nbsp;<a href="#I:I">I</a>&nbsp;<a href="#I:L">L</a>&nbsp;<a href="#I:M">M</a>&nbsp;<a href="#I:N">N</a>&nbsp;<a href="#I:P">P</a>&nbsp;<a href="#I:R">R</a>&nbsp;<a href="#I:S">S</a>&nbsp;<a href="#I:T">T</a>&nbsp;<a href="#I:U">U</a>&nbsp;<a href="#I:V">V</a>&nbsp;<a href="#I:W">W</a>&nbsp;</div>
+<a name="I:X">
+<!--   -->
+</a>
+<h2 class="title">X</h2>
+<dl>
+<dt><span class="memberNameLink"><a href="net/milkbowl/vault2/helper/Locatable.html#x--">x()</a></span> - Method in class net.milkbowl.vault2.helper.<a href="net/milkbowl/vault2/helper/Locatable.html" title="class in net.milkbowl.vault2.helper">Locatable</a></dt>
+<dd>&nbsp;</dd>
+</dl>
+<a name="I:Y">
+<!--   -->
+</a>
+<h2 class="title">Y</h2>
+<dl>
+<dt><span class="memberNameLink"><a href="net/milkbowl/vault2/helper/Locatable.html#y--">y()</a></span> - Method in class net.milkbowl.vault2.helper.<a href="net/milkbowl/vault2/helper/Locatable.html" title="class in net.milkbowl.vault2.helper">Locatable</a></dt>
+<dd>&nbsp;</dd>
+<dt><span class="memberNameLink"><a href="net/milkbowl/vault2/helper/Locatable.html#yaw--">yaw()</a></span> - Method in class net.milkbowl.vault2.helper.<a href="net/milkbowl/vault2/helper/Locatable.html" title="class in net.milkbowl.vault2.helper">Locatable</a></dt>
+<dd>&nbsp;</dd>
+</dl>
+<a name="I:Z">
+<!--   -->
+</a>
+<h2 class="title">Z</h2>
+<dl>
+<dt><span class="memberNameLink"><a href="net/milkbowl/vault2/helper/Locatable.html#z--">z()</a></span> - Method in class net.milkbowl.vault2.helper.<a href="net/milkbowl/vault2/helper/Locatable.html" title="class in net.milkbowl.vault2.helper">Locatable</a></dt>
+<dd>&nbsp;</dd>
+</dl>
+<a href="#I:A">A</a>&nbsp;<a href="#I:B">B</a>&nbsp;<a href="#I:C">C</a>&nbsp;<a href="#I:D">D</a>&nbsp;<a href="#I:E">E</a>&nbsp;<a href="#I:F">F</a>&nbsp;<a href="#I:G">G</a>&nbsp;<a href="#I:H">H</a>&nbsp;<a href="#I:I">I</a>&nbsp;<a href="#I:L">L</a>&nbsp;<a href="#I:M">M</a>&nbsp;<a href="#I:N">N</a>&nbsp;<a href="#I:O">O</a>&nbsp;<a href="#I:P">P</a>&nbsp;<a href="#I:R">R</a>&nbsp;<a href="#I:S">S</a>&nbsp;<a href="#I:T">T</a>&nbsp;<a href="#I:U">U</a>&nbsp;<a href="#I:V">V</a>&nbsp;<a href="#I:W">W</a>&nbsp;<a href="#I:X">X</a>&nbsp;<a href="#I:Y">Y</a>&nbsp;<a href="#I:Z">Z</a>&nbsp;</div>
 <!-- ======= START OF BOTTOM NAVBAR ====== -->
 <div class="bottomNav"><a name="navbar.bottom">
 <!--   -->
