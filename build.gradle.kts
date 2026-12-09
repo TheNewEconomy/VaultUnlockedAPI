@@ -4,7 +4,7 @@ plugins {
 }
 
 group = "net.milkbowl.vault"
-version = "2.20"
+version = "2.21"
 description = "VaultUnlockedAPI"
 
 repositories {

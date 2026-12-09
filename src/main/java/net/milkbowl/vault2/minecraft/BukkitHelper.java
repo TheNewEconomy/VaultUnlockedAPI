@@ -16,7 +16,9 @@ package net.milkbowl.vault2.minecraft;
     along with Vault.  If not, see <http://www.gnu.org/licenses/>.
  */
 
+import net.milkbowl.vault2.helper.Locatable;
 import net.milkbowl.vault2.helper.subject.Subject;
+import org.bukkit.Location;
 import org.bukkit.OfflinePlayer;
 
 import static net.milkbowl.vault2.helper.subject.Subject.player;
@@ -46,5 +48,9 @@ public class BukkitHelper {
    */
   public static Subject fromPlayer(final OfflinePlayer player) {
     return player(player.getUniqueId(), player.getName());
+  }
+
+  public static Location fromLocatable(final Locatable locatable) {
+    return new Location(serializedLocation);
   }
 }
