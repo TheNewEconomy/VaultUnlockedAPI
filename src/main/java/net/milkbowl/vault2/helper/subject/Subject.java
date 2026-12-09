@@ -17,6 +17,7 @@ package net.milkbowl.vault2.helper.subject;
  */
 
 import java.util.UUID;
+import java.util.Optional;
 
 /**
  * Represents a subject with a unique identifier, a name, and a flag indicating
@@ -93,4 +94,43 @@ public class Subject {
   public static Subject group(final String groupName) {
     return new Subject(groupName, groupName, SubjectType.GROUP);
   }
+
+  /**
+   * Attempts to parse the subject identifier.
+   * @return UUID if parseable
+   */
+  public Optional<UUID> uuid() {
+    try {
+      return Optional.of(UUID.fromString(identifier));
+    } catch(final IllegalArgumentException exception) {
+      return Optional.empty();
+    }
+  }
+
+  /**
+   * Checks subject classification.
+   * @return true if player
+   */
+  public boolean isPlayer() {
+    return type == SubjectType.PLAYER;
+  }
+
+  /**
+   * Checks subject classification.
+   * @return true if group
+   */
+  public boolean isGroup() {
+    return type == SubjectType.GROUP;
+  }
+
+  /**
+   * Creates a group with a distinct identifier and display name.
+   * @param identifier group identifier
+   * @param displayIdentifier display name
+   * @return group subject
+   */
+  public static Subject group(final String identifier, final String displayIdentifier) {
+    return new Subject(identifier, displayIdentifier, SubjectType.GROUP);
+  }
+
 }

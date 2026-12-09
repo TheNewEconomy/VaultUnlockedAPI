@@ -107,4 +107,53 @@ public class Locatable {
 
     this.yaw = yaw;
   }
+
+  /**
+   * Retrieves the floor-aligned blockX coordinate.
+   * @return coordinate
+   */
+  public int blockX() {
+    return (int)Math.floor(x);
+  }
+
+  /**
+   * Retrieves the floor-aligned blockY coordinate.
+   * @return coordinate
+   */
+  public int blockY() {
+    return (int)Math.floor(y);
+  }
+
+  /**
+   * Retrieves the floor-aligned blockZ coordinate.
+   * @return coordinate
+   */
+  public int blockZ() {
+    return (int)Math.floor(z);
+  }
+
+  /**
+   * Retrieves the floor-aligned chunkX coordinate.
+   * @return coordinate
+   */
+  public int chunkX() {
+    return blockX() >> 4;
+  }
+
+  /**
+   * Retrieves the floor-aligned chunkZ coordinate.
+   * @return coordinate
+   */
+  public int chunkZ() {
+    return blockZ() >> 4;
+  }
+
+  /**
+   * Copies this mutable location.
+   * @return independent location
+   */
+  public Locatable copy() {
+    return new Locatable(world, x, y, z, pitch, yaw);
+  }
+
 }

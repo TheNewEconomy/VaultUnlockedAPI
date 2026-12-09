@@ -15,59 +15,215 @@ package net.milkbowl.vault2.protection;
     along with Vault.  If not, see <http://www.gnu.org/licenses/>.
  */
 
+import java.util.*;
 import net.milkbowl.vault2.helper.Locatable;
-import org.jetbrains.annotations.NotNull;
-
-import java.util.Optional;
-import java.util.UUID;
+import net.milkbowl.vault2.helper.subject.Subject;
+import net.milkbowl.vault2.helper.context.*;
+import net.milkbowl.vault2.protection.actor.ProtectionActor;
+import net.milkbowl.vault2.protection.context.ProtectionContext;
 
 /**
- * ProtectionUnlocked
- *
+ * Provider contract for non-mutating protection evaluation. No asynchronous safety is implied.
+ * 
  * @author creatorfromhell
  * @since 2.21
  */
 public interface ProtectionUnlocked {
 
   /**
-   * Checks if the protection feature is enabled.
-   *
-   * @return true if the protection is enabled, false otherwise.
+   * Checks provider availability.
+   * @return true if enabled
    */
   boolean isEnabled();
 
-
   /**
-   * Retrieves the name associated with this instance.
-   *
-   * @return a non-null String representing the name.
+   * Retrieves provider identity.
+   * @return stable provider name
    */
-  @NotNull
   String getName();
 
   /**
-   * Determines if the claim feature is supported.
-   *
-   * @return true if claim functionality is supported; false otherwise.
+   * Lists supported actions; support may still depend on request context.
+   * @return supported actions
    */
-  boolean supportsClaim();
+  Set<ProtectionAction> supportedActions();
 
   /**
-   * Attempts to retrieve a claim associated with this instance, if supported.
-   *
-   * @return an Optional containing the ClaimUnlocked instance if available; otherwise, an empty Optional.
+   * Lists optional capabilities.
+   * @return supported capabilities
    */
-  Optional<ClaimUnlocked> claim();
+  default Set<ProtectionCapability> capabilities() {
+    if (!supportsClaim()) {
+      return Collections.emptySet();
+    }
+    return Collections.singleton(ProtectionCapability.CLAIMS);
+  }
 
-  boolean canInteract(final UUID subject, final Locatable locatable);
+  /**
+   * Checks action support.
+   * @param action operation
+   * @return true if supported
+   */
+  default boolean supports(final ProtectionAction action) {
+    return supportedActions().contains(action);
+  }
 
-  boolean canBuild(final UUID subject, final Locatable locatable);
+  /**
+   * Retrieves optional claim service.
+   * @return claim service if available
+   */
+  default Optional<ClaimUnlocked> claim() {
+    return Optional.empty();
+  }
 
-  boolean canBreak(final UUID subject, final Locatable locatable);
+  /**
+   * Checks claim discovery availability.
+   * @return true if available
+   */
+  default boolean supportsClaim() {
+    return claim().isPresent();
+  }
 
-  boolean canUse(final UUID subject, final Locatable locatable);
+  /**
+   * Evaluates without performing the action. Providers must honor all affected locations or return unsupported. Call on the platform thread required by the provider.
+   * @param context complete request
+   * @return non-null response
+   */
+  ProtectionResponse check(final ProtectionContext context);
 
-  boolean canPvp(final UUID subject, final UUID target);
+  /**
+   * Evaluates a simple subject action.
+   * @param subject actor
+   * @param locatable target location
+   * @param action operation
+   * @return response
+   */
+  default ProtectionResponse check(final Subject subject, final Locatable locatable, final ProtectionAction action) {
+    return check(ProtectionContext.of(subject, locatable, action));
+  }
 
-  boolean canDamage(final UUID subject, final UUID target);
+  /**
+   * Checks explicit permission for build.
+   * @param subject actor
+   * @param locatable target location
+   * @return true only for explicit allowance
+   */
+  default boolean canBuild(final Subject subject, final Locatable locatable) {
+    return check(subject, locatable, ProtectionAction.BUILD).allowed();
+  }
+
+  /**
+   * Checks explicit permission using a player UUID.
+   * @param subject player UUID
+   * @param locatable target location
+   * @return true only for explicit allowance
+   */
+  default boolean canBuild(final UUID subject, final Locatable locatable) {
+    return canBuild(Subject.player(subject, subject.toString()), locatable);
+  }
+
+  /**
+   * Checks explicit permission for block_break.
+   * @param subject actor
+   * @param locatable target location
+   * @return true only for explicit allowance
+   */
+  default boolean canBreak(final Subject subject, final Locatable locatable) {
+    return check(subject, locatable, ProtectionAction.BLOCK_BREAK).allowed();
+  }
+
+  /**
+   * Checks explicit permission using a player UUID.
+   * @param subject player UUID
+   * @param locatable target location
+   * @return true only for explicit allowance
+   */
+  default boolean canBreak(final UUID subject, final Locatable locatable) {
+    return canBreak(Subject.player(subject, subject.toString()), locatable);
+  }
+
+  /**
+   * Checks explicit permission for interact.
+   * @param subject actor
+   * @param locatable target location
+   * @return true only for explicit allowance
+   */
+  default boolean canInteract(final Subject subject, final Locatable locatable) {
+    return check(subject, locatable, ProtectionAction.INTERACT).allowed();
+  }
+
+  /**
+   * Checks explicit permission using a player UUID.
+   * @param subject player UUID
+   * @param locatable target location
+   * @return true only for explicit allowance
+   */
+  default boolean canInteract(final UUID subject, final Locatable locatable) {
+    return canInteract(Subject.player(subject, subject.toString()), locatable);
+  }
+
+  /**
+   * Checks explicit permission for use.
+   * @param subject actor
+   * @param locatable target location
+   * @return true only for explicit allowance
+   */
+  default boolean canUse(final Subject subject, final Locatable locatable) {
+    return check(subject, locatable, ProtectionAction.USE).allowed();
+  }
+
+  /**
+   * Checks explicit permission using a player UUID.
+   * @param subject player UUID
+   * @param locatable target location
+   * @return true only for explicit allowance
+   */
+  default boolean canUse(final UUID subject, final Locatable locatable) {
+    return canUse(Subject.player(subject, subject.toString()), locatable);
+  }
+
+  /**
+   * Checks explicit permission against a target at its location.
+   * @param subject initiating subject
+   * @param target target actor
+   * @param locatable target location
+   * @return true only for explicit allowance
+   */
+  default boolean canPvp(final Subject subject, final ProtectionActor target, final Locatable locatable) {
+    return check(new ProtectionContext(ProtectionAction.PVP, ProtectionActor.of(subject), locatable, null, target, Collections.emptyList(), new Context(locatable.world(), LookupMode.EXACT))).allowed();
+  }
+
+  /**
+   * Legacy location-free check; fails closed unless a provider overrides it with safe location resolution.
+   * @param subject actor UUID
+   * @param target target UUID
+   * @return false by default
+   */
+  @Deprecated
+  default boolean canPvp(final UUID subject, final UUID target) {
+    return false;
+  }
+
+  /**
+   * Checks explicit permission against a target at its location.
+   * @param subject initiating subject
+   * @param target target actor
+   * @param locatable target location
+   * @return true only for explicit allowance
+   */
+  default boolean canDamage(final Subject subject, final ProtectionActor target, final Locatable locatable) {
+    return check(new ProtectionContext(ProtectionAction.ENTITY_DAMAGE, ProtectionActor.of(subject), locatable, null, target, Collections.emptyList(), new Context(locatable.world(), LookupMode.EXACT))).allowed();
+  }
+
+  /**
+   * Legacy location-free check; fails closed unless a provider overrides it with safe location resolution.
+   * @param subject actor UUID
+   * @param target target UUID
+   * @return false by default
+   */
+  @Deprecated
+  default boolean canDamage(final UUID subject, final UUID target) {
+    return false;
+  }
+
 }
