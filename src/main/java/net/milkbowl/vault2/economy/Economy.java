@@ -633,6 +633,10 @@ public interface Economy {
    * Note: {@code pluginName} should be used for logging/diagnostics only and MUST NOT affect
    * business logic.
    * </p>
+   * <p>
+   * Note: this default reads the balance and then deposits or withdraws the difference, so it
+   * is not atomic. Providers should override it with an atomic implementation.
+   * </p>
    * @param pluginName the name of the plugin setting the currency
    * @param accountID  the unique identifier of the player's account
    * @param amount     the amount of currency to set for the player in the specified world
@@ -662,6 +666,10 @@ public interface Economy {
    * business logic.
    * <br>
    * If the provider does not support multiple worlds, the provider's default world will be used.
+   * </p>
+   * <p>
+   * Note: this default reads the balance and then deposits or withdraws the difference, so it
+   * is not atomic. Providers should override it with an atomic implementation.
    * </p>
    * @param pluginName the name of the plugin setting the currency
    * @param accountID  the unique identifier of the player's account
@@ -697,6 +705,10 @@ public interface Economy {
    * If the provider does not support multi-currency, the provider's default currency will be
    * used.
    * </p>
+   * <p>
+   * Note: this default reads the balance and then deposits or withdraws the difference, so it
+   * is not atomic. Providers should override it with an atomic implementation.
+   * </p>
    * @param pluginName the name of the plugin setting the currency
    * @param accountID  the unique identifier of the player's account
    * @param worldName  the name of the world where the currency amount is being set
@@ -722,8 +734,12 @@ public interface Economy {
 
   /**
    * Transfers a specified monetary amount from one user to another within the context of a given plugin.
-   * The method ensures atomicity by attempting to revert the withdrawal if the deposit fails.
+   * The method attempts to revert the withdrawal if the deposit fails.
    *
+   * <p>
+   * Note: this default withdraws and deposits in two separate calls, so it is not atomic.
+   * Providers should override it with an atomic implementation.
+   * </p>
    * @param pluginName the name of the plugin initiating the transfer; must not be null
    * @param from the unique identifier (UUID) of the user account from which the amount will be withdrawn; must not be null
    * @param to the unique identifier (UUID) of the user account to which the amount will be deposited; must not be null
@@ -742,7 +758,10 @@ public interface Economy {
     final EconomyResponse depositResponse = deposit(pluginName, to, withdrawResponse.amount);
     if(depositResponse.type != ResponseType.SUCCESS) {
       //deposit back to our withdrawal account to prevent losing out when the deposit fails
-      deposit(pluginName, from, amount);
+      final EconomyResponse refundResponse = deposit(pluginName, from, withdrawResponse.amount);
+      if(refundResponse.type != ResponseType.SUCCESS) {
+        return new MultiEconomyResponse(amount, ResponseType.FAILURE, "Deposit failed and refund to the source account failed: " + depositResponse.errorMessage + " / " + refundResponse.errorMessage);
+      }
       return new MultiEconomyResponse(amount, depositResponse.type, depositResponse.errorMessage);
     }
     successResponse.addBalance(from, withdrawResponse.balance);
@@ -756,6 +775,10 @@ public interface Economy {
    * into the target account. If the deposit operation fails, the withdrawn amount is refunded
    * to the source account to ensure consistency.
    *
+   * <p>
+   * Note: this default withdraws and deposits in two separate calls, so it is not atomic.
+   * Providers should override it with an atomic implementation.
+   * </p>
    * @param pluginName The name of the plugin initiating the transfer.
    *                   Must not be null.
    * @param from       The unique identifier of the sender's account.
@@ -782,7 +805,10 @@ public interface Economy {
     final EconomyResponse depositResponse = deposit(pluginName, to, worldName, withdrawResponse.amount);
     if(depositResponse.type != ResponseType.SUCCESS) {
       //deposit back to our withdrawal account to prevent losing out when the deposit fails
-      deposit(pluginName, from, worldName, amount);
+      final EconomyResponse refundResponse = deposit(pluginName, from, worldName, withdrawResponse.amount);
+      if(refundResponse.type != ResponseType.SUCCESS) {
+        return new MultiEconomyResponse(amount, ResponseType.FAILURE, "Deposit failed and refund to the source account failed: " + depositResponse.errorMessage + " / " + refundResponse.errorMessage);
+      }
       return new MultiEconomyResponse(amount, depositResponse.type, depositResponse.errorMessage);
     }
     successResponse.addBalance(from, withdrawResponse.balance);
@@ -796,6 +822,10 @@ public interface Economy {
    * the target account. If the deposit fails, the withdrawn amount is returned to the source account
    * to ensure consistency.
    *
+   * <p>
+   * Note: this default withdraws and deposits in two separate calls, so it is not atomic.
+   * Providers should override it with an atomic implementation.
+   * </p>
    * @param pluginName the name of the plugin initiating the transfer
    * @param from the unique identifier (UUID) of the source account
    * @param to the unique identifier (UUID) of the target account
@@ -817,7 +847,10 @@ public interface Economy {
     final EconomyResponse depositResponse = deposit(pluginName, to, worldName, currency, withdrawResponse.amount);
     if(depositResponse.type != ResponseType.SUCCESS) {
       //deposit back to our withdrawal account to prevent losing out when the deposit fails
-      deposit(pluginName, from, worldName, currency, amount);
+      final EconomyResponse refundResponse = deposit(pluginName, from, worldName, currency, withdrawResponse.amount);
+      if(refundResponse.type != ResponseType.SUCCESS) {
+        return new MultiEconomyResponse(amount, ResponseType.FAILURE, "Deposit failed and refund to the source account failed: " + depositResponse.errorMessage + " / " + refundResponse.errorMessage);
+      }
       return new MultiEconomyResponse(amount, depositResponse.type, depositResponse.errorMessage);
     }
     successResponse.addBalance(from, withdrawResponse.balance);
